@@ -20,27 +20,36 @@ function sendMsg() {
             },
             body: JSON.stringify({message:msg}),
         })
-        .then(res=>{
-            console.log("Response 객체 전체:",res);
-            return res.json()
-
+        .then(res => {
+            const reader = res.body.getReader();  
+            const decoder = new TextDecoder("utf-8");
+            const botBox = addBotBox(""); 
+        
+            function readChunk() {
+                return reader.read().then(({ done, value }) => {
+                    if (done) {
+                        return;
+                    }
+                    const chunk = decoder.decode(value, { stream: true });
+                    botBox.innerText += chunk;
+                    return readChunk();
+                });
+            }
+        
+            return readChunk();
         })
-        .then(data=> {
-            addBotBox("Hello! Your random number is " + data.random_number);
-            addBotBox("random number was genereated from server.");
-        })
-        .catch(err=>{
+        .catch(err => {
             addBotBox("Error");
         });
     }
 }
 
 function addUserBox(msg) {
-    addBox(msg, true);
+   return addBox(msg, true);
 }
 
 function addBotBox(msg) {
-    addBox(msg, false);
+    return addBox(msg, false);
 }
 
 function addBox(msg, type = true) {
@@ -49,4 +58,5 @@ function addBox(msg, type = true) {
     box.classList.add(type ? "user" : "bot");
     box.innerText = msg;
     document.getElementById("chatbox").appendChild(box);
+    return box;
 }
