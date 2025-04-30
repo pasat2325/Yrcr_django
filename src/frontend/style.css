@@ -1,0 +1,106 @@
+body {
+    background-color: #161f15;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+    height: 70px;
+    background-color: #161f15dd;
+    margin-bottom: 20px;
+    position: fixed;
+    box-shadow: 0 8px 20px #161f15dd;
+}
+
+h1 {
+    color: rgb(126, 219, 83);
+    font-size: 1.5em;
+    text-align: left;
+    padding: 0 20px;
+}
+
+#chatbox {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.chat {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #161f15;
+    color: white;
+}
+
+.inbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #161f15;
+    color: white;
+    border: 1px solid #ddd;
+    margin: 0 10px;
+    padding: 20px;
+}
+
+#inchat {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    height: 100vh;
+    padding: 100px 20px 20px 20px;
+}
+
+.inbox-image {
+    display: block;
+    max-width: 80%;
+}
+
+#chat-form {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+
+#chat-form input[type="text"] {
+    width: 80%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    color: white;
+    border-radius: 15px;
+    margin-right: 10px;
+    background-color: #161f15;
+}
+
+#chat-form input[type="text"]:focus {
+    outline: none;
+    border-color: #4caf50;
+}
+
+#chat-form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    background-color: #4caf50;
+    color: white;
+    cursor: pointer;
+}
+
+#chat-form button:hover {
+    background-color: #45a049;
+}
