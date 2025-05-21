@@ -26,15 +26,21 @@ def index(request):
                 }
             ]
 
-        # 사용자 메시지 저장
-        request.session['chat_history'].append({
-            "role": "user",
-            "content": user_msg
+        history = request.session.get('chat_history', [])
+        history.append({
+            "role" : "user",
+            "content" : user_msg
         })
+        request.session['chat_history'] = history
 
         # GPT 스트리밍 응답 생성
         def generate():
             assistant_text = ""
+
+            print("=== 히스토리 ===")
+            for msg in request.session['chat_history']:
+                print(msg)
+                
             stream = client.chat.completions.create(
                 model="gpt-3.5-turbo",
                 messages=request.session['chat_history'],
@@ -46,12 +52,12 @@ def index(request):
                     assistant_text += part
                     yield part
 
-            # 응답을 히스토리에 저장
-            request.session['chat_history'].append({
-                "role": "assistant",
-                "content": assistant_text
+            history = request.session.get('chat_history', [])
+            history.append({
+            "role": "assistant",
+            "content": assistant_text
             })
-            request.session.modified = True  # 세션 변경 알림
+            request.session['chat_history'] = history
 
         return StreamingHttpResponse(generate(), content_type="text/plain")
 
