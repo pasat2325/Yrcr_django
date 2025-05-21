@@ -1,6 +1,8 @@
 from django.shortcuts import render
 from django.http import StreamingHttpResponse
 from django.views.decorators.csrf import csrf_exempt
+from .weather import get_weather_condition
+from .city_coords import CITY_COORDS
 from dotenv import load_dotenv
 from openai import OpenAI
 import json
@@ -15,6 +17,11 @@ def index(request):
     if request.method == 'POST':
         data = json.loads(request.body)
         user_msg = data.get("message")
+
+        # 광주 위경도 기준 날씨 정보 가져오기
+        lat, lon = CITY_COORDS.get("광주")
+        weather = get_weather_condition(lat, lon)
+        print("🌤️ 날씨 정보:", weather)
 
         # 세션에 대화 히스토리 없으면 초기화
         if 'chat_history' not in request.session:
@@ -37,10 +44,6 @@ def index(request):
         def generate():
             assistant_text = ""
 
-            print("=== 히스토리 ===")
-            for msg in request.session['chat_history']:
-                print(msg)
-                
             stream = client.chat.completions.create(
                 model="gpt-3.5-turbo",
                 messages=request.session['chat_history'],
