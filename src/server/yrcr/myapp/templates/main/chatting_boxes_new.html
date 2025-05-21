@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+    <head>
+        {% load static %}
+        <meta charset="UTF-8" />
+        <title>요로코롬</title>
+        <link rel="stylesheet" href="{% static 'main/css/style_new.css' %}" />
+    </head>
+    <body style="width: 100%">
+        <noscript
+            >해당 서비스는 JavaScript가 설치되어 있어야 동작
+            가능합니다.</noscript
+        >
+        <div id="root" style="width: 100%; overflow: hidden">
+            <!--div class="w-full h-full px-6 pt-10 break-keep overflow-auto"-->
+            <h1>요로코롬</h1>
+            <!-- 뒤로 가기 버튼, 헤더 텍스트 등 헤더 내용이 들어갈 부분-->
+        </div>
+        <div id="inchat">
+            <div id="chatbox">
+                <div class="chat">
+                    <svg class="bot-icon">
+                        <rect id="rect-bot"
+                        />
+                    </svg>
+                    <div class="chatbox">
+                        <span> 안녕하세요. 당신의 개인 여행 플래너 요로코롬입니다. 어디로 여행을 떠나고 싶으신가요? </span>
+                    </div>
+                </div>
+                <div class="chat">
+                    <div class="chatbox user">
+                        <span> 내일 광주로 당일치기 여행 갈건데 일정 추천해줘. </span>
+                    </div>
+                </div>
+                <div class="chat">
+                    <svg class="bot-icon">
+                        <rect id="rect-bot"
+                        />
+                    </svg>
+                    <div class="chatbox">
+                        <span>
+                            3월 15일 여행 일정입니다. 날씨는 비 예보가 있기 때문에 실내활동 위주로 추천해드리겠습니다.<br><br>
+                                
+                                1) 아시아문화전당(오전 9:00~오전 10:30) <br>
+                                2) 양림미술관 관람(오전 10:40~ 11:30)<br>
+                                3) 000피자집에서 점심(12:00~오후1:00)<br>
+                                4) 이이남 스튜디오(오후1시~ 오후2시)<br>
+                                5) ~<br><br>
+                                
+                                🥳현재 아시아문화전당에서는 <b>2025 ACC CONTACT《우리의 몸에는 타인이 깃든다》</b>전시회가 진행중이니 방문해보세요!<br>
+                                삭제하거나 추가하고 싶은 부분이 있다면 말씀해주세요
+                            
+                        </span>
+                    </div>
+                </div>
+                <div class="chat">
+                    <div class="chatbox user">
+                        <span> 첫날 오전 일정은 다른 걸로 바꿔줘. </span>
+                    </div>
+                </div>
+                <div class="chat">
+                    <svg class="bot-icon">
+                        <rect id="rect-bot"
+                        />
+                    </svg>
+                    <div class="chatbox">
+                        <span>
+                            아시아문화전당 대신 펭귄마을에 방문해보세요. 나머지 일정은 그대로 유지할게요.<br><br>
+
+                                1) 펭귄마을(오전 9:00~오전 10:30) <br>
+                                2) 양림미술관 관람(오전 10:40~ 11:30)<br>
+                                3) 000피자집에서 점심(12:00~오후1:00)<br>
+                                4) 이이남 스튜디오(오후1시~ 오후2시)<br>
+                                5) ~<br><br>
+
+                                삭제하거나 추가하고 싶은 부분이 있다면 말씀해주세요
+
+                        </span>
+                    </div>
+                </div>
+                <div class="chat">
+                    <div class="chatbox user">
+                        <span>
+                            확정된 일정 사진과 함께 정리해서 알려줘.
+                        </span>
+                    </div>
+                </div>
+                <div class="chat">
+                    <svg class="bot-icon">
+                        <rect id="rect-bot"
+                        />
+                    </svg>
+                    <div class="chatbox">
+                        <span>
+                            3월 15일부터 3월 16일까지 일정입니다.<br><br>
+                            
+                            1) 펭귄마을(오전 9:00~오전 10:30)<br>
+                            <img class="inbox-image" src="{% static 'main/images/leeleenam_studio.jpg' %}" alt="양림동 펭귄마을"><br>
+                            2) 양림미술관 관람(오전 10:40~ 11:30)<br>
+                            <img class="inbox-image"  src="{% static 'main/images/leeleenam_studio.jpg' %}" alt="양림미술관"><br>
+                            3) 000피자집에서 점심(12:00~오후1:00)<br><br>
+                            4) 이이남 스튜디오(오후1시~ 오후2시)<br>
+                            <img class="inbox-image"  src="{% static 'main/images/leeleenam_studio.jpg' %}" alt="이이남스튜디오"><br>
+                            
+                        </span>
+                    </div>
+                </div>
+                <div id="chatbox-bottom-space" style="height: 8rem"></div>
+            </div>
+            
+            
+        </div>
+       
+        
+        <div>
+            <div style="display: flex">
+                <form id="chat-form">
+                    <input
+                        type="text"
+                        name="message"
+                        id="input"
+                        placeholder="채팅을 입력하세요."
+                    ></input>
+                    <button
+                        type="submit"
+                        style="height: 5rem"
+                    >
+                        보내기
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+    </body>
+    <script src="{% static 'main\js\index.js' %}"></script>
+</html>
