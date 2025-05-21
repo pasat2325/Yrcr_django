@@ -10,7 +10,7 @@ load_dotenv()
 api_key=os.getenv('GOOGLE_API_KEY')
 genai.configure(api_key=api_key)
 
-model = genai.GenerativeModel('gemini-1.5-pro')
+model = genai.GenerativeModel('gemini-1.5-flash')
 
 # gemini 버전 확인
 # for m in genai.list_models():
