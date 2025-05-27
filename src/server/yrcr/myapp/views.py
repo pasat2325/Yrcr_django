@@ -120,4 +120,4 @@ def index(request):
 
         return StreamingHttpResponse(generate(), content_type="text/plain")
 
-    return render(request, 'main/chatting_boxes_new.html')
+    return render(request, 'main/chatting_boxes.html')
