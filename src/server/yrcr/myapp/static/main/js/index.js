@@ -1,4 +1,5 @@
 // form에 리스너 연결
+console.log("index.js loaded");
 const form = document.getElementById("chat-form");
 form.addEventListener("submit", function (e) {
     console.log("submit");

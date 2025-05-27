@@ -1,5 +1,6 @@
 <!-DOCTYPE html>
 {% load static %}
+
 <html lang="ko">
     <head>
         <meta charset="UTF-8" />
@@ -76,34 +77,16 @@
                         "
                     >
                         <span>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing
-                            elit. Nam augue ipsum, hendrerit et convallis non,
-                            malesuada eget arcu. Quisque vitae nunc quis diam
-                            imperdiet laoreet quis non arcu. Mauris ac pulvinar
-                            lectus. Praesent eget massa fermentum, auctor mi in,
-                            feugiat dui. Donec fermentum sed turpis egestas
-                            viverra. Sed accumsan ante eget massa laoreet, et
-                            auctor tellus dapibus. Sed ut posuere ante, ut
-                            interdum neque. Sed tempus, tellus luctus lobortis
-                            commodo, lacus augue ultricies leo, at rhoncus
-                            libero risus sed leo. Nam tincidunt magna fringilla
-                            lectus tincidunt, non suscipit lectus efficitur.
-                            Etiam ut lectus id arcu congue dapibus. Curabitur
-                            vestibulum, magna sit amet auctor ornare, libero
-                            libero dignissim nulla, eu tempus urna ante et quam.
-                            Vestibulum vel interdum diam. Aliquam nec sagittis
-                            lectus. Curabitur gravida tincidunt arcu, quis
-                            sagittis magna tempor non. Duis sit amet vestibulum
-                            nulla. Nullam at eros quis nulla hendrerit vehicula
-                            nec sit amet ligula. Fusce pharetra vehicula mi eget
-                            ornare. Cras sodales neque non enim facilisis
-                            aliquet. Cras urna orci, venenatis tempor odio ut,
-                            mollis semper massa. Suspendisse potenti. Vestibulum
-                            consectetur vulputate mauris quis bibendum. Etiam
-                            tempor lorem a finibus ultrices. Morbi mauris ante,
-                            bibendum sodales nisl eu, sollicitudin rutrum nisl.
-                            Cras congue hendrerit urna vitae porttitor.
-                            Curabitur aliquam enim non dapibus fermentum.
+                            3월 15일부터 3월 16일까지 일정입니다. 날씨는 비 예보가 있기 때문에 실내활동 위주로 추천해드리겠습니다.<br><br>
+                            
+                            1) 아시아문화전당(오전 9:00~오전 10:30)<br>
+                            2) 000전시회관람(오전 10:40~ 11:30)<br>
+                            3) 000식당에서 점심(12:00~오후1:00)<br>
+                            4) 디저트후식(오후1시~ 오후2시)<br>
+                            5) ~<br><br>
+                            
+                            삭제하거나 추가하고 싶은 부분이 있다면 말씀해주세요<br>
+                            
                         </span>
                     </div>
                 </div>
@@ -164,10 +147,51 @@
                     </div>
                 </div>
             </div>
+            <div style="margin-bottom: 1rem">
+                <div style="display: flex">
+                    <svg width="40" height="40">
+                        <rect
+                            width="40"
+                            height="40"
+                            stroke="darkgreen"
+                            stroke-width="3"
+                            fill="lightgreen"
+                        />
+                        이 문장은 사용자의 웹 브라우저가 svg 요소를 지원하지
+                        않을 때 나타납니다!
+                    </svg>
+                    <div
+                        style="
+                            border: 1px solid darkgray;
+                            margin-left: 0.8rem;
+                            padding: 2rem;
+                            max-width: 90%;
+                        "
+                    >
+                        <span>
+                            3월 15일부터 3월 16일까지 일정입니다.<br><br>
+                            
+                            1) 펭귄마을(오전 9:00~오전 10:30)<br>
+                            <img src="{% static 'images/yanglimdong_penguin_village.jpg' %}" alt="양림동 펭귄마을"><br>
+                            2) 양림미술관 관람(오전 10:40~ 11:30)<br>
+                            <img src="{% static 'images/yanglim_art_gallery.jpg' %}" alt="양림미술관"><br>
+                            3) 000피자집에서 점심(12:00~오후1:00)<br>
+                            4) 이이남 스튜디오(오후1시~ 오후2시)<br>
+                            <img src="{% static 'images/leeleenam_studio.jpg' %}" alt="이이남스튜디오"><br>
+                            5) ~<br><br>
+                            
+                            이렇게 일정을 수정시에 비용입니다.<br><br>
+                            
+                            총 비용은:40000원(식비) 무료(전시회관람비) 5000원(교통비)로 총 인당 45000원입니다.<br>
+                            
+                        </span>
+                    </div>
+                </div>
+            </div>
         </div>
         <div style="margin: 1rem">
             <div style="display: flex">
-                <form method = "post" id="chat-form">
+                <form id="chat-form">
                     <input
                         type="text"
                         name="message"
@@ -176,7 +200,8 @@
                     ></input>
                     <div style="margin: 0.3rem"></div>
                     <button
-                        type="submit"
+                        type="button"
+                        onclick="alert('버튼 클릭 확인')"
                         style="height: 5rem"
                     >
                         보내기
@@ -186,5 +211,6 @@
         </div>
     </body>
     <script src="{% static 'main\js\index.js' %}"></script>
-
 </html>
+
+
