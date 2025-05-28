@@ -67,6 +67,8 @@ def index(request):
         else:
             weather_summary = f"{start_date_str}~{end_date_str} 날씨는 예보 범위를 초과해서 제공 할 수 없음."
 
+        print("날씨:", weather_summary)
+
         # GPT 메시지 구성
         if 'chat_history' not in request.session:
             request.session['chat_history'] = []

@@ -1,3 +1,10 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: black;
+}
+
 body {
     background-color: #121a11;
     color: white;
@@ -6,7 +13,7 @@ body {
     padding: 0;
 }
 
-#root {
+#header {
     display: flex;
     flex-direction: column;
     /* align-items: center; */
@@ -18,6 +25,138 @@ body {
     box-shadow: 0 8px 20px #161f15;
 }
 
+#root {
+    padding-left: 300px;
+}
+
+/* -------------------SIDEBAR------------------------ */
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 100%;
+    background-color: #253b23;
+    padding: 20px 5px 0 5px;
+    box-shadow: inset 2px 0 20px rgba(0, 0, 0, 0.5);
+}
+
+#calender-title {
+    font-size: 1.2em;
+    color: #7edb53;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.calendar-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5px;
+    height: 70px;
+}
+
+#input-date {
+    width: 100%;
+    height: 40px;
+    border-radius: 20px;
+    padding: 0 20px;
+    background-color: #1b271a;
+    color: white;
+    text-align: center;
+    border: none;
+    outline: none;
+}
+
+/*#3 */
+.calendar-nav button {
+    /* button 요소에 기본적으로 설정되는 스타일 속성 초기화 */
+    border: none;
+    outline: none;
+    background-color: transparent;
+    padding: 0;
+    cursor: pointer;
+    color: #45a049;
+}
+
+.calender-wrapper {
+    width: 100%;
+    background: #101110;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+/*#6*/
+.calender-wrapper .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.calender-wrapper .nav .current-date {
+    font-size: 24px;
+    font-weight: 600;
+}
+.calender-wrapper .nav button {
+    width: 38px;
+    height: 38px;
+    font-size: 30px;
+    color: #878787;
+}
+
+/*#7*/
+.calendar ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    text-align: center;
+}
+.calendar .weeks li {
+    font-weight: 500;
+}
+.calendar .days {
+    margin-bottom: 20px;
+}
+.calendar ul li {
+    /*#8*/
+    width: calc(100% / 7);
+    /*#9*/
+    position: relative;
+}
+.calendar .days li {
+    /*#10*/
+    z-index: 1;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+/*#11*/
+.days li.inactive {
+    color: #aaa;
+}
+
+.days li.active {
+    color: #fff;
+}
+.calendar .days li::before {
+    position: absolute;
+    content: "";
+    height: 40px;
+    width: 40px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    z-index: -1;
+}
+.days li:hover::before {
+    background: #295225;
+}
+.days li.active::before {
+    background: #008aff;
+}
+
+/* -------------------CHAT BOX----------------------- */
 h1 {
     color: rgb(126, 219, 83);
     font-size: 1.5em;
@@ -89,10 +228,11 @@ h1 {
     margin: 10px 10px 15px 0;
 }
 
+/* -------------------INPUT------------------- */
 #chat-form {
     position: fixed;
     bottom: 0;
-    width: 100%;
+    width: 60%;
     height: 50px;
     padding: 0px 10px;
     margin-bottom: 15px;
@@ -102,7 +242,7 @@ h1 {
 }
 
 #chat-form input[type="text"] {
-    width: 80%;
+    width: 60%;
     padding: 15px;
     border: 1px solid #ccc;
     color: white;
