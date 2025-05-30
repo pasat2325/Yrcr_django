@@ -86,8 +86,6 @@ def index(request):
 
     # 관광지 추천 및 후보 추출(20개)
     top_places = recommend_places(user_pref, top_n=20)
-    for place in top_places:
-        print(place)
     CANDIDATES = [p["place_name"] for p in top_places]
     COORDS = {
         p["place_name"]: (p["latitude"], p["longtitude"]) for p in top_places
