@@ -2,13 +2,27 @@ body {
     background-color: #121a11;
     color: white;
     font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
+   }
+aside{
+    color: white;
+    margin-top: 30px;
+    border: 5px solid greenyellow;
+    width: 300px;
+    text-align: center;
+
+}
+.sidebar{
+        position: sticky;
+        top: 100px;
+        text-align: center;
+}
+main{
+    padding-right: 30px;
 }
 
 #root {
     display: flex;
-    flex-direction: column;
+    flex-direction: raw;
     /* align-items: center; */
     /* justify-content: center; */
     height: 70px;
@@ -21,13 +35,14 @@ body {
 h1 {
     color: rgb(126, 219, 83);
     font-size: 1.5em;
-    text-align: left;
-    padding: 0 20px;
+    padding: 20px 20px;
 }
 
 #chatbox-container {
+
     display: flex;
     flex-direction: column;
+    margin-right: 200px;
     padding: 20px;
 }
 
@@ -39,7 +54,10 @@ h1 {
     padding: 1rem;
     max-width: 80%;
 }
-
+#root img{
+    width: 5%;
+    display: inline-block;
+}
 .user {
     margin-left: auto;
     margin-right: 0;
@@ -76,10 +94,10 @@ h1 {
 
 #inchat {
     display: flex;
-    flex-direction: column;
-    /* justify-content: center; */
+        /* justify-content: center; */
+    width:100%
     height: 100vh;
-    padding: 100px 20px 20px 20px;
+    padding: 50px 20px 20px 20px;
 }
 
 .inbox-image {
@@ -93,6 +111,7 @@ h1 {
     position: fixed;
     bottom: 0;
     width: 100%;
+    padding-left: 140px;
     height: 50px;
     margin-bottom: 15px;
     box-sizing: border-box;
@@ -101,7 +120,7 @@ h1 {
 }
 
 #chat-form input[type="text"] {
-    width: 80%;
+    width: 60%;
     padding: 15px;
     border: 1px solid #ccc;
     color: white;
@@ -117,7 +136,7 @@ h1 {
 
 #chat-form button {
     padding: 10px 20px;
-    box-sizing: border-box;
+    box-sizing:border-box;
     border: none;
     border-radius: 5px;
     background-color: #4caf50;
@@ -127,4 +146,8 @@ h1 {
 
 #chat-form button:hover {
     background-color: #45a049;
+}
+
+.chat-input{
+    padding-bottom: 50px;
 }
