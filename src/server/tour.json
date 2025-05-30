@@ -1,0 +1,889 @@
+[
+  {
+    "place_name": "송정떡갈비거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "포충사",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+  },
+  {
+    "place_name": "예술의거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "상무지구먹자골목",
+    "place_category": "음식",
+    "themes": ["활기찬", "가볍게", "데이트코스", "가족과함께"]
+  },
+  {
+    "place_name": "환벽당",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "오웬기념각",
+    "place_category": "일반관광지",
+    "themes": ["감성", "가족과함께", "가볍게"]
+  },
+  {
+    "place_name": "광주패밀리랜드",
+    "place_category": "레저/스포츠",
+    "themes": ["활기찬", "가족과함께", "가볍게"]
+  },
+  {
+    "place_name": "예림식물원",
+    "place_category": "일반관광지",
+    "themes": ["조용한", "가족과함께", "힐링"]
+  },
+  {
+    "place_name": "장열사",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "무등계곡",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "원효계곡",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "본량학생야영장",
+    "place_category": "야영장",
+    "themes": ["힐링", "조용한", "가족과함께"]
+  },
+  {
+    "place_name": "청풍야영장",
+    "place_category": "야영장",
+    "themes": ["힐링", "조용한", "가족과함께"]
+  },
+  {
+    "place_name": "관덕정",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "신창선사유적지",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "우림동석실고분",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "장고분",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "무진고성",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "오백전",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "경찰충혼탑",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+  },
+  {
+    "place_name": "3.1운동기념비",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+  },
+  {
+    "place_name": "사적비군",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+  },
+  {
+    "place_name": "오중렬선생상",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "남평문씨쌍효문",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "정려비각",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "용아생가",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "우일선사택",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "이장우가옥",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "최승효가옥",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "충민사",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "충장사",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "월봉서원",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "광주어린이대공원",
+    "place_category": "일반유원지/일반놀이공원",
+    "themes": ["가족과함께", "활기찬", "가볍게"]
+  },
+  {
+    "place_name": "광주호호수생태원",
+    "place_category": "일반유원지/일반놀이공원",
+    "themes": ["가족과함께", "활기찬", "가볍게"]
+  },
+  {
+    "place_name": "지산유원지",
+    "place_category": "일반유원지/일반놀이공원",
+    "themes": ["가족과함께", "활기찬", "가볍게"]
+  },
+  {
+    "place_name": "충현원",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "일곡그린큰숲마을",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "금연마을",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  }
+
+  {
+    "place_name": "아시아음식거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "송산유원지",
+    "place_category": "일반유원지/일반놀이공원",
+    "themes": ["가족과함께", "활기찬", "가볍게"]
+  },
+  {
+    "place_name": "서오층석탑",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "동오층석탑",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "석조여래좌상",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "충효동도요지",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "무등산주상절리대",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+  },
+  {
+    "place_name": "화훼관광단지",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "청동기시대집자리유적",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "무진고성",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "소쇄원",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "명옥헌",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "삼거동고인돌군",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "범세동선생묘",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "만취정",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "양송천묘역",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "용진정사",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "명화동장고분",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "양씨삼강문",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "빙월당",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "호가정",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "김봉호가옥",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "취병조형유허비",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "용두동지석묘",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "수완동왕버들",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "만귀정",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "부용정",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "칠석동은행나무",
+    "place_category": "역사/유적지",
+    "themes": ["조용한", "힐링", "혼자가기좋은"]
+  },
+  {
+    "place_name": "고원희가옥",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "풍영정",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "무양서원",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "입석마을입석",
+    "place_category": "역사/유적지",
+    "themes": ["조용한", "혼자가기좋은", "힐링"]
+  },
+  {
+    "place_name": "필문이선제부조묘",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "괘고정수",
+    "place_category": "역사/유적지",
+    "themes": ["조용한", "힐링", "혼자가기좋은"]
+  },
+  {
+    "place_name": "광주신창동유적지",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "병천사",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "양과동정",
+    "place_category": "역사/유적지",
+    "themes": ["조용한", "전통적인", "혼자가기좋은"]
+  },
+  {
+    "place_name": "김용학가옥",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "정지장군환삼",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주십신사지석불",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주십신사지석비",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주향교",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "오지호가옥",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "정지장군예장석묘",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "고내상성지",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "전상의장군예장석묘",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "허백련춘설헌",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "증심사삼층석탑",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "충효동왕버들",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주비엔날레",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주국제영어마을",
+    "place_category": "영어마을",
+    "themes": ["가볍게", "힐링", "감성"]
+  },
+  
+  {
+    "place_name": "가산마을",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "금곡마을",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "세심폭포",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "이재만가옥",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "패션의거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "서창한옥체험장",
+    "place_category": "일반관광지",
+    "themes": ["감성", "가족과함께", "가볍게"]
+  },
+  {
+    "place_name": "예암서원",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "불로동웨딩의거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "양송천묘역",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "무등산옛길",
+    "place_category": "일반관광지",
+    "themes": ["가족과함께", "가볍게", "힐링"]
+  },
+  {
+    "place_name": "운림제",
+    "place_category": "일반관광지",
+    "themes": ["감성", "가족과함께", "힐링"]
+  },
+  {
+    "place_name": "플라잉키즈",
+    "place_category": "일반관광지",
+    "themes": ["활기찬", "가족과함께", "가볍게"]
+  },
+  {
+    "place_name": "상징조형물",
+    "place_category": "일반관광지",
+    "themes": ["감성", "조용한", "가볍게"]
+  },
+  {
+    "place_name": "승촌보캠핑장",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "국립광주과학관",
+    "place_category": "문화시설",
+    "themes": ["감성", "가볍게", "힐링"]
+  },
+  {
+    "place_name": "광주건축자재의거리",
+    "place_category": "일반관광지",
+    "themes": ["활기찬", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "만주사",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "뽀로로파크",
+    "place_category": "일반관광지",
+    "themes": ["가족과함께", "활기찬", "가볍게"]
+  },
+  {
+    "place_name": "빛고을천문대",
+    "place_category": "일반관광지",
+    "themes": ["가족과함께", "조용한", "가볍게"]
+  },
+  {
+    "place_name": "세심폭포",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "병천사서원",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "전남향교전교실",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "용추폭포",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "윤상원생가",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "무등파크랜드",
+    "place_category": "일반유원지/일반놀이공원",
+    "themes": ["가족과함께", "활기찬", "가볍게"]
+  },
+  {
+    "place_name": "삼연주말농장",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "남광주역사테마파크",
+    "place_category": "일반관광지",
+    "themes": ["감성", "활기찬", "가족과함께"]
+  },
+  {
+    "place_name": "열지묘기념비",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주송정떡갈비골목",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "무돌길쉼터",
+    "place_category": "일반관광지",
+    "themes": ["힐링", "조용한", "가족과함께"]
+  },
+  {
+    "place_name": "첨단원조먹자골목",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "광주북구무등산수박마을",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주서구상무우미아트빌",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "인도아선교사사택",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "브라운선교사사택",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "허철선선교사사택",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "피터슨선교사사택",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+  },
+  {
+    "place_name": "원당산전망대",
+    "place_category": "N",
+    "themes": ["감성", "조용한", "가볍게"]
+  },
+  {
+    "place_name": "무등파크관광호텔무등산리프트모노레일",
+    "place_category": "일반관광지",
+    "themes": ["가족과함께", "감성", "가볍게"]
+  },
+  {
+    "place_name": "무등산보리밥거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "충장로거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "무등산평촌명품마을",
+    "place_category": "일반관광지",
+    "themes": ["가족과함께", "힐링", "가볍게"]
+  },
+  {
+    "place_name": "광주시민의숲야영장",
+    "place_category": "야영장",
+    "themes": ["힐링", "조용한", "가족과함께"]
+  },
+  {
+    "place_name": "광주자동차의거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "천제단",
+    "place_category": "N",
+    "themes": ["감성", "조용한", "가볍게"]
+  },
+  {
+    "place_name": "동학농민혁명기념비",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주동학농민혁명기념공원",
+    "place_category": "레저/스포츠",
+    "themes": ["활기찬", "가족과함께", "가볍게"]
+  },
+  {
+    "place_name": "더하기센터",
+    "place_category": "일반관광지",
+    "themes": ["감성", "조용한", "가볍게"]
+  },
+  {
+    "place_name": "주노글램핑",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "한솔농장",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "매월농장",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "조대장미의거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "너릿재유아숲공원",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+  },
+  {
+    "place_name": "안전체험디자인연구소",
+    "place_category": "일반관광지",
+    "themes": ["감성", "조용한", "가볍게"]
+  },
+  {
+    "place_name": "무등산자락길잡이협동조합",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "빛고을농촌테마공원",
+    "place_category": "레저/스포츠",
+    "themes": ["활기찬", "가족과함께", "가볍게"]
+  },
+  {
+    "place_name": "광주오리요리의거리",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "광주패밀리랜드카라반캠핑장",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  
+  {
+    "place_name": "소태하늘체험농장",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "동리단길",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "청춘발산마을",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "성산수족관",
+    "place_category": "문화시설",
+    "themes": ["감성", "가족과함께", "힐링"]
+  },
+  {
+    "place_name": "유네스코민주인권로",
+    "place_category": "일반관광지",
+    "themes": ["감성", "조용한", "가볍게"]
+  },
+  {
+    "place_name": "글로리",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주5G미디어실증체험관",
+    "place_category": "문화시설",
+    "themes": ["감성", "가볍게", "힐링"]
+  },
+  {
+    "place_name": "무등산전망대",
+    "place_category": "일반관광지",
+    "themes": ["가족과함께", "가볍게", "힐링"]
+  },
+  {
+    "place_name": "광산구국민여가친환경오토캠핑장",
+    "place_category": "문화시설",
+    "themes": ["힐링", "조용한", "가족과함께"]
+  },
+  {
+    "place_name": "휴파크",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "장미옥",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주시립수목원",
+    "place_category": "자연관광",
+    "themes": ["힐링", "조용한", "가족과함께", "가볍게"]
+  },
+  {
+    "place_name": "창암마을",
+    "place_category": "N",
+    "themes": ["감성", "조용한", "가볍게"]
+  },
+  {
+    "place_name": "국립광주과학관과학놀이관",
+    "place_category": "문화시설",
+    "themes": ["감성", "가볍게", "힐링"]
+  },
+  {
+    "place_name": "식목일스테이",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "내셔널지오글램핑",
+    "place_category": "문화시설",
+    "themes": ["힐링", "감성", "가족과함께"]
+  },
+  {
+    "place_name": "동명동한옥체험시설",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "유유한",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "백운광장스트리트푸드존",
+    "place_category": "음식",
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+  },
+  {
+    "place_name": "맥문동숲길",
+    "place_category": "일반관광지",
+    "themes": ["감성", "조용한", "가볍게"]
+  },
+  {
+    "place_name": "패밀리랜드카라반캠핑장",
+    "place_category": "문화시설",
+    "themes": ["힐링", "감성", "가족과함께"]
+  },
+  {
+    "place_name": "하녹1974",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  },
+  {
+    "place_name": "광주솔로몬로파크",
+    "place_category": "레저/스포츠",
+    "themes": ["활기찬", "가족과함께", "가볍게"]
+  },
+  {
+    "place_name": "화담사",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "경장각",
+    "place_category": "역사/유적지",
+    "themes": ["전통적인", "조용한", "힐링"]
+  },
+  {
+    "place_name": "주노글램핑인광주",
+    "place_category": "문화시설",
+    "themes": ["힐링", "감성", "가족과함께"]
+  },
+  {
+    "place_name": "낭만글램핑",
+    "place_category": "문화시설",
+    "themes": ["감성", "힐링", "조용한"]
+  },
+  {
+    "place_name": "양림동역사문화마을",
+    "place_category": "문화시설",
+    "themes": ["전통적인", "감성", "조용한"]
+  },
+  {
+    "place_name": "동명동한옥체험시설",
+    "place_category": "문화시설",
+    "themes": ["감성", "조용한", "힐링"]
+  }
+
+
+
+]
+
