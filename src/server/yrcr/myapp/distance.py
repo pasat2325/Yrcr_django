@@ -1,5 +1,5 @@
 from haversine import haversine #구면 상 두 지점에서의 거리 계산 공식
-
+# 추후 캐싱 필요
 def total_distance(order,coords):
     """
     주어진 방문 순서로 관광지를 방문할 때, 총 이동 경로를 리턴한다.

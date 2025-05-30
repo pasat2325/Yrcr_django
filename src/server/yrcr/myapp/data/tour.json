@@ -188,7 +188,7 @@
     "place_name": "금연마을",
     "place_category": "문화시설",
     "themes": ["감성", "조용한", "힐링"]
-  }
+  },
 
   {
     "place_name": "아시아음식거리",
@@ -442,7 +442,7 @@
   },
   {
     "place_name": "광주국제영어마을",
-    "place_category": "영어마을",
+    "place_category": "일반관광지",
     "themes": ["가볍게", "힐링", "감성"]
   },
   
@@ -633,7 +633,7 @@
   },
   {
     "place_name": "원당산전망대",
-    "place_category": "N",
+    "place_category": "일반관광지지",
     "themes": ["감성", "조용한", "가볍게"]
   },
   {
@@ -668,7 +668,7 @@
   },
   {
     "place_name": "천제단",
-    "place_category": "N",
+    "place_category": "역사/유적지지",
     "themes": ["감성", "조용한", "가볍게"]
   },
   {
@@ -799,7 +799,7 @@
   },
   {
     "place_name": "창암마을",
-    "place_category": "N",
+    "place_category": "일반관광지지",
     "themes": ["감성", "조용한", "가볍게"]
   },
   {
@@ -882,8 +882,5 @@
     "place_category": "문화시설",
     "themes": ["감성", "조용한", "힐링"]
   }
-
-
-
 ]
 
