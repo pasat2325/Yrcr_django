@@ -32,7 +32,7 @@ def recommend_places(user_pref, top_n=20):
     for place in top_places:
         latlon = coord_map.get(place["place_name"])
         if latlon:
-            place["longtitude"], place["latitude"] = latlon
+            place["latitude"], place["longtitude"] = latlon
     return top_places
 
 # 5일간의 날씨 예측 데이터를 가져온다.

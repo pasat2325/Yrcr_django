@@ -1,65 +1,81 @@
 <!DOCTYPE html>
-
 <html lang="ko">
   <head>
     {% load static %}
     <meta charset="UTF-8" />
     <title>요로코롬</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="{% static 'main/css/style_new.css' %}" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" />
+    
+
+    <!-- JS -->
     <script type="text/javascript" src="https://cdn.jsdelivr.net/jquery/latest/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.17/index.global.min.js'></script>
+    
+    <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                var calendarEl = document.getElementById('calendar');
+                var calendar = new FullCalendar.Calendar(calendarEl, {
+                    initialView: 'dayGridMonth',
+                    selectable: true
+                });
+                calendar.render();
+            });
+    </script>
+    <script src="https://kit.fontawesome.com/21e8d1f7a4.js" crossorigin="anonymous"></script>
+
+
+    <style>
+            #calendar {
+                width: 300px;
+                height: 400px;
+            }
+    </style>
   </head>
+
   <body style="width: 100%">
     <noscript>해당 서비스는 JavaScript가 설치되어 있어야 동작 가능합니다.</noscript>
 
-    <div id="sidebar">
-      <div class="calender-wrapper">
-        <div id="calender-title">여행 날짜 선택</div>
-        <div class="pick-date"></div>
-        <input id="input-date" type="text" name="daterange" value="01/01/2018 - 01/15/2018" />
+    <!-- 사이드바 -->
+    <aside id="sidebar">
+      <div class="sidebar">
+        <h1><i class="fa-regular fa-map"></i> 지역 선택</h1>
+        <div class="region-select-wrapper">
+          <select id="city-dropdown" class="region-select">
+            <option value="광주">광주광역시</option>
+            <option value="서울">서울특별시</option>
+            <option value="대전">대전광역시</option>
+            <option value="부산">부산광역시</option>
+            <option value="인천">인천광역시</option>
+            <option value="제주">제주특별시</option>
+          </select>
+        </div>
+
+        <h1><i class="fa-regular fa-calendar"></i> 날짜 선택</h1>
+        <div class="date-picker-container">
+          <label class="date-picker-label" for="input-date"></label>
+          <input class="date-picker" id="input-date" name="daterange" type="text" value="06/01/2025 - 06/01/2025" />
+        </div>
       </div>
+    </aside>
+
+    <div id="navbar" class="navbar-fixed">
+      <img src="{% static 'main/images/yrcr_logo.png' %}" alt="logo" class="logo-img">
+      <h1 class="navbar-title">요로코롬</h1>
     </div>
-
-    <script>
-      $(function () {
-        $('input[name="daterange"]').daterangepicker(
-          {
-            minYear: 2025,
-            maxYear: 2026,
-            locale: {
-              format: 'MM월 DD일',
-              separator: ' ~ ',
-              applyLabel: '확인',
-              cancelLabel: '취소',
-              fromLabel: 'From',
-              toLabel: 'To',
-              customRangeLabel: 'Custom',
-              weekLabel: 'W',
-              daysOfWeek: ['일', '월', '화', '수', '목', '금', '토'],
-              monthNames: ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'],
-              firstDay: 1
-            },
-            alwaysShowCalendars: true,
-            startDate: '05/23/2025',
-            endDate: '05/24/2025',
-            drops: 'auto'
-          },
-          function (start, end, label) {
-            console.log('New date range selected: ' + start.format('YYYY-MM-DD') + ' to ' + end.format('YYYY-MM-DD') + ' (predefined range: ' + label + ')')
-          }
-        )
-      })
-    </script>
-
+    <!-- 메인 콘텐츠 -->
     <div id="root">
-      <div id="header" style="width: 100%; overflow: hidden">
-        <!-- div class="w-full h-full px-6 pt-10 break-keep overflow-auto" -->
-        <h1>요로코롬</h1>
-        <!-- 뒤로 가기 버튼, 헤더 텍스트 등 헤더 내용이 들어갈 부분 -->
-      </div>
       <div id="inchat">
-        <div id="chatbox"></div>
+        <div id="chatbox">
+          <div class="chat-profile">
+          <img src="{% static 'main/images/yrcr_logo.png' %}" alt="bot" class="profile-img">
+          </div>
+        </div>
       </div>
 
       <div id="chatbox-bottom-space" style="height: 8rem"></div>
@@ -73,8 +89,33 @@
         </div>
       </div>
     </div>
+
+    <!-- JS -->
+    <script src="{% static 'main/js/index.js' %}"></script>
+    <script>
+      $(function () {
+        $('input[name="daterange"]').daterangepicker({
+          minYear: 2025,
+          maxYear: 2026,
+          locale: {
+            format: 'MM월 DD일',
+            separator: ' ~ ',
+            applyLabel: '확인',
+            cancelLabel: '취소',
+            fromLabel: 'From',
+            toLabel: 'To',
+            customRangeLabel: 'Custom',
+            weekLabel: 'W',
+            daysOfWeek: ['일', '월', '화', '수', '목', '금', '토'],
+            monthNames: ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'],
+            firstDay: 1
+          },
+          alwaysShowCalendars: true,
+          startDate: '06/01/2025',
+          endDate: '06/01/2025',
+          drops: 'auto'
+        });
+      });
+    </script>
   </body>
-  <script src="{% static 'main\js\index.js' %}"></script>
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
 </html>
