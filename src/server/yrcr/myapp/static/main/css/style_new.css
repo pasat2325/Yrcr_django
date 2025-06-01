@@ -34,13 +34,32 @@ body {
     position: fixed;
     top: 0;
     left: 0;
-    width: 300px;
+    width: 330px;
     height: 100%;
     margin-top: 70px;
     background-color: #253b23;
     padding: 20px 5px 0 5px;
     box-shadow: inset 2px 0 20px rgba(0, 0, 0, 0.5);
 }
+ .sidebar{
+        position: sticky;
+        top: 100px;
+        text-align: left;
+        
+}
+
+
+h1 {
+    color: rgb(126, 219, 83);
+    font-size: 1.5em;
+    padding: 20px 20px;
+}
+
+.sidebar h1{
+    padding: 0px 10px 0;
+    display: inline-block;
+}
+
 
 #calender-title {
     font-size: 1.2em;
@@ -280,7 +299,7 @@ h1 {
 }
 
 .region-select {
-  width: 100%;
+  width: 98%;
   padding: 10px 15px;
   background-color: #161f15;
   border: 1px solid #4e534e;
@@ -338,3 +357,70 @@ h1 {
   font-size: 1.5rem;
   margin: 0;
 }
+
+.btn{
+        width: 100%;
+        color: yellowgreen;
+        margin-bottom: 50px;
+    }
+    a{color: white;
+        text-decoration: none;
+    }
+    #calendar {
+        margin-top: 10px;
+    }
+
+    h2{
+        color:white;
+        font-size: 15px;
+    }
+
+    .fc-toolbar {
+    align-items: center;
+    display: flex;
+    justify-content: left;
+}
+.sidebar {
+    position: sticky;
+    top: 100px;
+    text-align: left;
+    width: 330px;
+}
+
+   .fc-toolbar-chunk {
+    align-items: center;
+    display: flex;
+    justify-content: left;
+}
+
+.chat {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.chat.bot {
+  flex-direction: row;  
+}
+
+.chat.user {
+  flex-direction: row-reverse;  
+}
+
+.chat-profile {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#calendar {
+        margin-top: 10px;
+        padding-left: 10px;
+    }

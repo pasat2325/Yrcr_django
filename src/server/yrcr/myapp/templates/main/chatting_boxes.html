@@ -31,9 +31,9 @@
 
 
     <style>
-            #calendar {
-                width: 300px;
-                height: 400px;
+      #calendar {
+              width: 300px;
+              height: 400px;
             }
     </style>
   </head>
@@ -57,10 +57,8 @@
         </div>
 
         <h1><i class="fa-regular fa-calendar"></i> 날짜 선택</h1>
-        <div class="date-picker-container">
-          <label class="date-picker-label" for="input-date"></label>
-          <input class="date-picker" id="input-date" name="daterange" type="text" value="06/01/2025 - 06/01/2025" />
-        </div>
+        <div id='calendar'></div>
+
       </div>
     </aside>
 
@@ -89,7 +87,7 @@
         </div>
       </div>
     </div>
-
+{% comment %} 
     <!-- JS -->
     <script src="{% static 'main/js/index.js' %}"></script>
     <script>
@@ -116,6 +114,6 @@
           drops: 'auto'
         });
       });
-    </script>
+    </script> {% endcomment %}
   </body>
 </html>
