@@ -5,16 +5,16 @@ body {
    }
 aside{
     color: white;
-    margin-top: 30px;
-    border: 5px solid greenyellow;
-    width: 300px;
-    text-align: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.5);
+    padding-right: 10px;
+    width: 320px;
+    text-align: left;
 
 }
 .sidebar{
         position: sticky;
         top: 100px;
-        text-align: center;
+        text-align: left;;
 }
 main{
     padding-right: 30px;
@@ -28,6 +28,7 @@ main{
     height: 70px;
     background-color: #161f15;
     margin-bottom: 20px;
+    border-bottom: 1px solid #4e534e;
     position: fixed;
     box-shadow: 0 8px 20px #161f15;
 }
@@ -36,6 +37,11 @@ h1 {
     color: rgb(126, 219, 83);
     font-size: 1.5em;
     padding: 20px 20px;
+}
+
+.sidebar h1{
+    padding: 0px 10px 0;
+    display: inline-block;
 }
 
 #chatbox-container {
@@ -150,3 +156,35 @@ h1 {
 .chat-input{
     padding-bottom: 50px;
 }
+
+ .date-picker-container {
+      margin-top: 30px;
+    }
+
+    .date-picker-label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 23px;
+      color: yellowgreen;
+
+    }
+
+    .date-picker {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      color: #45a049;
+    }
+    .btn{
+        width: 100%;
+        color: yellowgreen;
+        margin-bottom: 50px;
+    }
+    a{color: white;
+        text-decoration: none;
+    }
+    #calendar {
+        margin-top: 10px;
+    }
