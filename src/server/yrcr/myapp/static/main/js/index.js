@@ -40,10 +40,10 @@ document.addEventListener("DOMContentLoaded", function () {
             },
             body: JSON.stringify(selectedRange),
         })
-            .then((response) => response.json())
+            .then((response) => response.text())
             .then((data) => {
                 console.log("서버 응답:", data);
-                alert(data.message || "날짜 범위가 서버에 저장되었습니다.");
+                addBotBox(data); 
                 applyBtn.disabled = true;
                 calendar.unselect();
             })
@@ -65,20 +65,21 @@ function sendMsg() {
     const input = document.getElementById("input");
     const msg = input.value.trim();
     if (!msg) return;
-
+    /*
     if (!selectedRange) {
         alert("먼저 날짜를 선택하세요.");
         return;
-    }
+    }*/
 
     addUserBox(msg);
     input.value = "";
 
     const payload = {
-        message: msg,
-        start_date: selectedRange.start_date,
-        end_date: selectedRange.end_date,
+    message: msg,
+    start_date: selectedRange?.start_date || null,
+    end_date: selectedRange?.end_date || null,
     };
+
 
     fetch("http://127.0.0.1:8000", {
         method: "POST",
@@ -142,3 +143,7 @@ function getCookie(name) {
     }
     return cookieValue;
 }
+window.addEventListener("DOMContentLoaded", () => {
+  const msg = "안녕하세요! 여행 일정을 도와드릴게요 😊\n먼저 여행 날짜를 선택해 주세요.";
+  addBotBox(msg);  // 기존 함수 사용
+});

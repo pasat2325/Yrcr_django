@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from django.http import StreamingHttpResponse,JsonResponse
+from django.http import StreamingHttpResponse, JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from datetime import datetime
 from dotenv import load_dotenv
@@ -19,7 +19,12 @@ client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 BASE_DIR = Path(__file__).resolve().parent
 JSON_PATH = BASE_DIR / "data" / "tour.json"
 
-# 사용자의 취향 태그를 바탕으로 상위 20개의 관광지를를 선정한다.
+def stream_response(text):
+    def generate():
+        yield text
+    return StreamingHttpResponse(generate(), content_type="text/plain")
+
+# 사용자의 취향 태그를 바탕으로 상위 20개의 관광지를 선정한다.
 def recommend_places(user_pref, top_n=20):
     with open(JSON_PATH, "r", encoding="utf-8") as f:
         all_places = json.load(f)
@@ -57,22 +62,62 @@ def index(request):
 
     data = json.loads(request.body)
     user_msg = data.get("message", "")
-
-    # 사용자 선택으로 교체 필요
     target_city = data.get("city", "광주")
-    start_date_str = data.get("start_date", "2025-06-01")
-    end_date_str   = data.get("end_date",   "2025-06-02")
-    print(f"▶ 받은 날짜 범위: {start_date_str} ~ {end_date_str}")
+    start_date_str = data.get("start_date")
+    end_date_str = data.get("end_date")
+    user_pref = []
+
+    if not start_date_str or not end_date_str:
+        return stream_response("여행 일정을 도와드릴게요 😊\n먼저 여행 날짜를 선택해 주세요.")
+
+    if not user_msg:
+        return stream_response("추천을 위해 선호하는 여행 스타일을 알려주세요! 원하는 분위기를 입력하면, 인공지능이 자동으로 선호 태그를 추출합니다!")
+
+    tag_prompt = [
+    {
+        "role": "system",
+        "content": (
+            "사용자의 문장에서 여행 선호 태그를 최대한 정확히 추출해줘.\n"
+            "단, 반드시 아래 리스트 안에서만 골라야 해:\n"
+            "[\"감성\", \"조용한\", \"활기찬\", \"인스타감성\", \"전통적인\", \"현대적인\", \"힐링\", "
+            "\"실내\", \"실외\", \"혼자가기좋은\", \"데이트코스\", \"가족과함께\", "
+            "\"실내/외\", \"오락\", \"레저/스포츠\", \"자연관광\", \"문화시설\", "
+            "\"역사/유적지\", \"음식\"]\n\n"
+            "사용자가 직접 태그 이름을 언급하지 않아도, 문장의 **의도나 분위기를 유추해서** 가장 적절한 태그들을 뽑아줘.\n"
+            "반드시 리스트 형식으로만 반환해줘."
+        )
+    },
+    {"role": "user", "content": user_msg}
+    ]
+
+    tag_response = client.chat.completions.create(
+        model="gpt-4o",
+        messages=tag_prompt
+    )
+    tag_raw = tag_response.choices[0].message.content
+
+    try:
+        user_pref = json.loads(tag_raw)
+    except:
+        return stream_response("태그를 정확히 이해하지 못했어요. 한 번 더 명확하게 입력해 주세요! 예: '감성적이고 실내 활동을 좋아해요'")
+
+    if not user_pref or not isinstance(user_pref, list):
+        return stream_response("태그를 정확히 추출하지 못했어요. 😥 조금 더 구체적으로 입력해 주세요. 예: '자연 풍경을 좋아하고, 활동적인 걸 원해요'")
+    
+    return JsonResponse({
+    "status": "tag_confirmed",
+    "user_pref": user_pref,
+    "message": "선호 태그가 반영되었습니다! 😊"
+    })
+    
+    print(user_pref)
 
     start_dt = datetime.strptime(start_date_str, "%Y-%m-%d")
-    end_dt   = datetime.strptime(end_date_str,   "%Y-%m-%d")
+    end_dt = datetime.strptime(end_date_str, "%Y-%m-%d")
     lat, lon = CITY_COORDS.get(target_city, (None, None))
     print(f"▶ 받은 날짜 범위: {start_dt} ~ {end_dt}")
-    weather_summary = "날씨 정보를 불러올 수 없음"
-    if not user_msg:
-        return JsonResponse({"status": "ok", "message": "날짜만 저장됨"})
 
-    
+    weather_summary = "날씨 정보를 불러올 수 없음"
     try:
         forecast_raw = get_weather_forecast(lat, lon)
         filtered = filter_forecast_by_date_range(forecast_raw, start_dt, end_dt)
@@ -85,29 +130,17 @@ def index(request):
     except Exception as e:
         print("날씨 에러:", e)
 
-    # 사용자 선호 태그 (임시, 교체 필요)
-    user_pref = ["가족과함께", "활기찬", "빡세게", "실내"]
-
-    # 관광지 추천 및 후보 추출(20개)
     top_places = recommend_places(user_pref, top_n=20)
     CANDIDATES = [p["place_name"] for p in top_places]
-    COORDS = {
-        p["place_name"]: (p["latitude"], p["longtitude"]) for p in top_places
-    }   
+    COORDS = {p["place_name"]: (p["latitude"], p["longtitude"]) for p in top_places}
 
-
-    # top_places: recommend_places() 결과 (길이 20)
     place_pool = [p["place_name"] for p in top_places]
-
-    # 사용자가 20개 중 원하는 관광지를 뽑음. 지금은 랜덤, 나중에 사용자 선택으로 교체 필요
     k = random.randint(3, 5)
     picked_places = random.sample(place_pool, k)
 
     all_routes = find_best_routes(CANDIDATES, COORDS, r=4)
     ranked = rank_routes(all_routes, picked_places)
-    #print(json.dumps(ranked[:10], ensure_ascii=False, indent=2))   
-    
-    # 상위 10개의 루트 조합
+
     TOP_N = 10
     route_candidates = [
         {
@@ -120,7 +153,6 @@ def index(request):
         for i, r in enumerate(ranked[:TOP_N])
     ]
 
-    # 프롬프트
     history = [
         {
             "role": "system",
@@ -139,12 +171,9 @@ def index(request):
                 "※ 중요 4) 기온 해석: 25°C 이상→'덥다', 15~24°C→'선선', 14°C 이하→'쌀쌀'."
             )
         },
-        {"role": "system", "content": "사용자 취향 태그: 가족과함께, 활기찬, 빡세게 (필요할 때만 언급)"},
+        {"role": "system", "content": f"사용자 취향 태그: {', '.join(user_pref)} (필요할 때만 언급)"},
         {"role": "system", "content": f"날씨 요약:\n{weather_summary}"},
-        {
-            "role": "system",
-            "content": "후보 루트 JSON:\n" + json.dumps(route_candidates, ensure_ascii=False, indent=2)
-        },
+        {"role": "system", "content": "후보 루트 JSON:\n" + json.dumps(route_candidates, ensure_ascii=False, indent=2)},
         {
             "role": "user",
             "content": (
@@ -158,8 +187,6 @@ def index(request):
             )
         }
     ]
-
-
 
     def generate():
         assistant_text = ""
