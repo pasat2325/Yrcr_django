@@ -16,28 +16,6 @@
     <script type="text/javascript" src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
     <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.17/index.global.min.js'></script>
-    
-    <script>
-            document.addEventListener('DOMContentLoaded', function () {
-                var calendarEl = document.getElementById('calendar');
-                var calendar = new FullCalendar.Calendar(calendarEl, {
-                    initialView: 'dayGridMonth',
-                    selectable: true,
-                    select: function(info) {
-                        var start = info.startStr;
-                        var end = info.endStr;
-                        // 선택된 날짜 범위를 처리하는 로직을 여기에 추가
-                        // 선택된 날짜 범위 저장
-                        selectedRange = {
-                          start: info.startStr,
-                          end: info.endStr
-                        };
-                        console.log('선택된 날짜:', start, '부터', end);
-                    }
-                });
-                calendar.render();
-            });
-    </script>
     <script src="https://kit.fontawesome.com/21e8d1f7a4.js" crossorigin="anonymous"></script>
 
 
@@ -123,6 +101,7 @@
 
     <!-- JS -->
     <script src="{% static 'main/js/index.js' %}"></script>
+    <!--
     <script>
       $(function () {
         $('input[name="daterange"]').daterangepicker({
@@ -148,45 +127,64 @@
         });
       });
     </script>
+    -->
     {% comment %} 적용버튼 누르면 선택된 날짜 범위를 서버로 전송하는 기능을 추가 {% endcomment %}
+    <!--
     <script>
-      document.addEventListener('DOMContentLoaded', function () {
-    var calendarEl = document.getElementById('calendar');
-    var applyBtn = document.getElementById('applyBtn');
-         // 적용 버튼 활성화
-      applyBtn.disabled = false;
+    let selectedRange = null;
+    let calendar = null;  // 전역 선언
+
+    document.addEventListener('DOMContentLoaded', function () {
+    const calendarEl = document.getElementById('calendar');
+    calendar = new FullCalendar.Calendar(calendarEl, {
+    initialView: 'dayGridMonth',
+    selectable: true,
+    select: function (info) {
+      const start_date = info.startStr;
+      const end_date = info.endStr;
+      selectedRange = {
+        start_date,
+        end_date
+      };
+      console.log('선택된 날짜:', start_date, '부터', end_date);
+      }
     });
-      
-  // 적용 버튼 클릭 시 서버로 전송
-  applyBtn.addEventListener('click', function (event) {
-    event.preventDefault(); // 기본 동작 방지
+    calendar.render();
+
+    const applyBtn = document.getElementById('applyBtn');
+    applyBtn.disabled = false;
+
+    applyBtn.addEventListener('click', function (event) {
+    event.preventDefault();
+
     if (!selectedRange) {
       alert('먼저 날짜 범위를 선택하세요.');
       return;
     }
 
-    fetch('http://127.0.0.1:8000/', {  // 서버 API 주소로 변경하세요
+    fetch('http://127.0.0.1:8000/', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'X-CSRFToken': getCookie('csrftoken')  // CSRF 토큰 함수 필요
+        'X-CSRFToken': getCookie('csrftoken')
       },
       body: JSON.stringify(selectedRange)
     })
-    .then(response => response.json())
-    .then(data => {
-      console.log('서버 응답:', data);
-      alert('날짜 범위가 서버에 저장되었습니다.');
-      // 필요 시 버튼 비활성화
-      applyBtn.disabled = true;
-      selectedRange = null;
-      calendar.unselect(); // 선택 초기화
-    })
-    .catch(error => {
-      console.error('전송 에러:', error);
-      alert('서버에 전송하는 중 오류가 발생했습니다.');
+      .then(response => response.text())
+      .then(data => {
+        console.log('서버 응답:', data);
+        alert('날짜 범위가 서버에 저장되었습니다.');
+        applyBtn.disabled = true;
+        selectedRange = null;
+        if (calendar) calendar.unselect();  //여기서 null 체크
+      })
+      .catch(error => {
+        console.error('전송 에러:', error);
+        alert('서버에 전송하는 중 오류가 발생했습니다.');
+      });
     });
-  });
+    });
+
 
   // CSRF 토큰 읽는 함수 (Django 사용 시 필요)
   function getCookie(name) {
@@ -204,6 +202,7 @@
     return cookieValue;
   }
   
-    </script>
+    </script>\
+    -->
   </body>
 </html>

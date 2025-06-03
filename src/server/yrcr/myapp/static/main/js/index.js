@@ -1,8 +1,62 @@
-// form에 리스너 연결
 console.log("index.js loaded");
+
+let selectedRange = null;
+let calendar = null;
+
+// 날짜 선택 캘린더 초기화
+document.addEventListener("DOMContentLoaded", function () {
+    const calendarEl = document.getElementById("calendar");
+    calendar = new FullCalendar.Calendar(calendarEl, {
+        initialView: "dayGridMonth",
+        selectable: true,
+        select: function (info) {
+            const start_date = info.startStr;
+            const end_date = info.endStr;
+            selectedRange = {
+                start_date,
+                end_date,
+            };
+            console.log("선택된 날짜:", start_date, "부터", end_date);
+        },
+    });
+    calendar.render();
+
+    const applyBtn = document.getElementById("applyBtn");
+    applyBtn.disabled = false;
+
+    applyBtn.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        if (!selectedRange) {
+            alert("먼저 날짜 범위를 선택하세요.");
+            return;
+        }
+
+        fetch("http://127.0.0.1:8000/", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "X-CSRFToken": getCookie("csrftoken"),
+            },
+            body: JSON.stringify(selectedRange),
+        })
+            .then((response) => response.json())
+            .then((data) => {
+                console.log("서버 응답:", data);
+                alert(data.message || "날짜 범위가 서버에 저장되었습니다.");
+                applyBtn.disabled = true;
+                calendar.unselect();
+            })
+            .catch((error) => {
+                console.error("전송 에러:", error);
+                alert("서버에 전송하는 중 오류가 발생했습니다.");
+            });
+    });
+});
+
+// 채팅 submit 이벤트 핸들러
 const form = document.getElementById("chat-form");
 form.addEventListener("submit", function (e) {
-    console.log("submit");
     e.preventDefault();
     sendMsg();
 });
@@ -10,43 +64,54 @@ form.addEventListener("submit", function (e) {
 function sendMsg() {
     const input = document.getElementById("input");
     const msg = input.value.trim();
-    if (msg) {
-        addUserBox(msg); 
-        input.value = "";
+    if (!msg) return;
 
-        fetch("http://127.0.0.1:8000", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json",
-            },
-            body: JSON.stringify({message:msg}),
-        })
-        .then(res => {
-            const reader = res.body.getReader();  
+    if (!selectedRange) {
+        alert("먼저 날짜를 선택하세요.");
+        return;
+    }
+
+    addUserBox(msg);
+    input.value = "";
+
+    const payload = {
+        message: msg,
+        start_date: selectedRange.start_date,
+        end_date: selectedRange.end_date,
+    };
+
+    fetch("http://127.0.0.1:8000", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            "X-CSRFToken": getCookie("csrftoken"),
+        },
+        body: JSON.stringify(payload),
+    })
+        .then((res) => {
+            const reader = res.body.getReader();
             const decoder = new TextDecoder("utf-8");
-            const botBox = addBotBox(""); 
-        
+            const botBox = addBotBox("");
+
             function readChunk() {
                 return reader.read().then(({ done, value }) => {
-                    if (done) {
-                        return;
-                    }
+                    if (done) return;
                     const chunk = decoder.decode(value, { stream: true });
                     botBox.innerText += chunk;
                     return readChunk();
                 });
             }
-        
+
             return readChunk();
         })
-        .catch(err => {
-            addBotBox("Error");
+        .catch((err) => {
+            console.error(err);
+            addBotBox("에러가 발생했습니다.");
         });
-    }
 }
 
 function addUserBox(msg) {
-   return addBox(msg, true);
+    return addBox(msg, true);
 }
 
 function addBotBox(msg) {
@@ -60,4 +125,20 @@ function addBox(msg, type = true) {
     box.innerText = msg;
     document.getElementById("chatbox").appendChild(box);
     return box;
+}
+
+// CSRF 토큰 함수
+function getCookie(name) {
+    let cookieValue = null;
+    if (document.cookie && document.cookie !== "") {
+        const cookies = document.cookie.split(";");
+        for (let cookie of cookies) {
+            cookie = cookie.trim();
+            if (cookie.startsWith(name + "=")) {
+                cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                break;
+            }
+        }
+    }
+    return cookieValue;
 }

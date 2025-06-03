@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from django.http import StreamingHttpResponse
+from django.http import StreamingHttpResponse,JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from datetime import datetime
 from dotenv import load_dotenv
@@ -62,13 +62,17 @@ def index(request):
     target_city = data.get("city", "광주")
     start_date_str = data.get("start_date", "2025-06-01")
     end_date_str   = data.get("end_date",   "2025-06-02")
+    print(f"▶ 받은 날짜 범위: {start_date_str} ~ {end_date_str}")
 
     start_dt = datetime.strptime(start_date_str, "%Y-%m-%d")
     end_dt   = datetime.strptime(end_date_str,   "%Y-%m-%d")
     lat, lon = CITY_COORDS.get(target_city, (None, None))
-    
+    print(f"▶ 받은 날짜 범위: {start_dt} ~ {end_dt}")
     weather_summary = "날씨 정보를 불러올 수 없음"
+    if not user_msg:
+        return JsonResponse({"status": "ok", "message": "날짜만 저장됨"})
 
+    
     try:
         forecast_raw = get_weather_forecast(lat, lon)
         filtered = filter_forecast_by_date_range(forecast_raw, start_dt, end_dt)
