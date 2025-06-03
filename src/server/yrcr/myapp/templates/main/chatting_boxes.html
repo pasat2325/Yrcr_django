@@ -22,7 +22,18 @@
                 var calendarEl = document.getElementById('calendar');
                 var calendar = new FullCalendar.Calendar(calendarEl, {
                     initialView: 'dayGridMonth',
-                    selectable: true
+                    selectable: true,
+                    select: function(info) {
+                        var start = info.startStr;
+                        var end = info.endStr;
+                        // 선택된 날짜 범위를 처리하는 로직을 여기에 추가
+                        // 선택된 날짜 범위 저장
+                        selectedRange = {
+                          start: info.startStr,
+                          end: info.endStr
+                        };
+                        console.log('선택된 날짜:', start, '부터', end);
+                    }
                 });
                 calendar.render();
             });
@@ -34,10 +45,25 @@
       #calendar {
               width: 300px;
               height: 400px;
-            }
-        .fc .fc-toolbar-title{
-         font-size: 25px !important; 
-}
+      }
+      .fc .fc-toolbar-title{
+        font-size: 25px !important; 
+      }
+      div.fc-scroller{
+        opacity:1.0;
+      }
+  
+      #applyBtn{
+          padding: 2px 5px;
+          border-radius: 10%;
+          color: yellowgreen; 
+          margin-right: 30px;
+          background-color: black;
+      }
+      #applyBtn:hover{
+        cursor: pointer;
+        border: 1px solid yellowgreen;
+      } 
     </style>
     <link rel="stylesheet" href="{% static 'main/css/style_new.css' %}" />
   </head>
@@ -60,7 +86,10 @@
           </select>
         </div>
 
-        <h1><i class="fa-regular fa-calendar"></i> 날짜 선택</h1>
+        <div class="date" style="display: flex; justify-content: space-between;">
+          <h1><i class="fa-regular fa-calendar"></i> 날짜 선택</h1>
+          <button id="applyBtn" disabled>적용하기</button>
+        </div>
         <div id='calendar'></div>
 
       </div>
@@ -118,6 +147,63 @@
           drops: 'auto'
         });
       });
+    </script>
+    {% comment %} 적용버튼 누르면 선택된 날짜 범위를 서버로 전송하는 기능을 추가 {% endcomment %}
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+    var calendarEl = document.getElementById('calendar');
+    var applyBtn = document.getElementById('applyBtn');
+         // 적용 버튼 활성화
+      applyBtn.disabled = false;
+    });
+      
+  // 적용 버튼 클릭 시 서버로 전송
+  applyBtn.addEventListener('click', function (event) {
+    event.preventDefault(); // 기본 동작 방지
+    if (!selectedRange) {
+      alert('먼저 날짜 범위를 선택하세요.');
+      return;
+    }
+
+    fetch('http://127.0.0.1:8000/', {  // 서버 API 주소로 변경하세요
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-CSRFToken': getCookie('csrftoken')  // CSRF 토큰 함수 필요
+      },
+      body: JSON.stringify(selectedRange)
+    })
+    .then(response => response.json())
+    .then(data => {
+      console.log('서버 응답:', data);
+      alert('날짜 범위가 서버에 저장되었습니다.');
+      // 필요 시 버튼 비활성화
+      applyBtn.disabled = true;
+      selectedRange = null;
+      calendar.unselect(); // 선택 초기화
+    })
+    .catch(error => {
+      console.error('전송 에러:', error);
+      alert('서버에 전송하는 중 오류가 발생했습니다.');
+    });
+  });
+
+  // CSRF 토큰 읽는 함수 (Django 사용 시 필요)
+  function getCookie(name) {
+    let cookieValue = null;
+    if (document.cookie && document.cookie !== '') {
+      const cookies = document.cookie.split(';');
+      for (let cookie of cookies) {
+        cookie = cookie.trim();
+        if (cookie.startsWith(name + '=')) {
+          cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+          break;
+        }
+      }
+    }
+    return cookieValue;
+  }
+  
     </script>
   </body>
 </html>
