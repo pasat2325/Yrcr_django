@@ -2,37 +2,44 @@
   {
     "place_name": "송정떡갈비거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://blog.kakaocdn.net/dn/6Mg3A/btrfPXaSuSK/UHEKgNvbiLdtTAn8GX0aA0/img.jpg"
   },
   {
     "place_name": "포충사",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"],
+    "image_path": "https://bbkk.kr/d/t/3/3159_DSC_1609.jpg"
   },
   {
     "place_name": "예술의거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkkLqJvRIo9M17oLu6jCqsyR1K07KSOVmOig&s"
   },
   {
     "place_name": "상무지구먹자골목",
     "place_category": "음식",
-    "themes": ["활기찬", "가볍게", "데이트코스", "가족과함께"]
+    "themes": ["활기찬", "가볍게", "데이트코스", "가족과함께"],
+    "image_path": "https://i.namu.wiki/i/zaimEmZ4XuOgq-vs8pZPu-a-qTGJ79AJNFIXkSNzz_WARJOww_7_5G2OR0pWYd5BRJf-3bfp-iUUw9Mvj3du9Q.webp"
   },
   {
     "place_name": "환벽당",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://lh4.googleusercontent.com/proxy/TcS4b5n0NWyOK8EzUN640MJgXXybHr_NbVS8XhnjodmJBiMA-AXADgugC8j3uj8TzPT7ITWQTEpnLzFDs6N9-ibJmz5lKdYsAOavMRC3Gysf7nwClZPyWxLnBZAogyKJ0II"
   },
   {
     "place_name": "오웬기념각",
     "place_category": "일반관광지",
-    "themes": ["감성", "가족과함께", "가볍게"]
+    "themes": ["감성", "가족과함께", "가볍게"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/98/3407998_image2_1.png"
   },
   {
     "place_name": "광주패밀리랜드",
     "place_category": "레저/스포츠",
-    "themes": ["활기찬", "가족과함께", "가볍게"]
+    "themes": ["활기찬", "가족과함께", "가볍게"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyNDAyMDFfMjcg/MDAxNzA2NzcyMDYwNDE4.6-K0n7z1bE0NafYEdNlBBj1KUyEOFeSgZdU3awMP4zsg.RIh4j_5663cYsa84WMrWxtN-VE9W91FXJkEAznSwIZ4g.JPEG.ggamanglee/SE-70A0155B-5BB2-4DEB-8353-9D475AFC7F8C.jpg?type=w800"
   },
   {
     "place_name": "예림식물원",
@@ -40,144 +47,172 @@
     "themes": ["조용한", "가족과함께", "힐링"]
   },
   {
-    "place_name": "장열사",
+    "place_name": "장렬사",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://www.hiks.or.kr/attach/board/15/content/20191029161722it1HYe5qyi6WBJ4tNNWK.jpg"
   },
   {
     "place_name": "무등계곡",
     "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMzA3MjdfMjY4/MDAxNjkwNDQwOTg2OTUy.w17bW66Qhw8I0-5tz--7Ki4reYnDbsjTYxHwjnilq70g.xYPgdgZF4m74VycPXKYgUGUJSFSSdGWkaDXtkz30Tqcg.JPEG.cjh3445/IMG_2731.jpg?type=w800"
   },
   {
     "place_name": "원효계곡",
     "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMzA4MDJfMjM3/MDAxNjkwOTU5ODMzODcz.2LqyRbClRr9C8-evVn2O6hY4zwuCTh5frbm7bb4PJBkg.ELa2owpM8Wc1bDhT-bOSNhaje7E6nObtxh4ymPf-N8cg.JPEG.ggamanglee/712652001.795931public.jpg?type=w800"
   },
   {
     "place_name": "본량학생야영장",
     "place_category": "야영장",
-    "themes": ["힐링", "조용한", "가족과함께"]
+    "themes": ["힐링", "조용한", "가족과함께"],
+    "image_path": "https://gwangju.grandculture.net/Image?localName=gwangju&id=GC600P06991"
   },
   {
     "place_name": "청풍야영장",
     "place_category": "야영장",
-    "themes": ["힐링", "조용한", "가족과함께"]
+    "themes": ["힐링", "조용한", "가족과함께"],
+    "image_path": "https://www.grandculture.net/Image?localName=gwangju&id=GC600P02481&t=middle"
   },
   {
     "place_name": "관덕정",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://home.sarangbang.com/v2/thumb/thumb.php?type=news&w=700&src=202407/30/20240730152032354085.jpg"
   },
   {
     "place_name": "신창선사유적지",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://image.xn--ok0b236bp0a.com/content_travel/2020021417395015816695909528.jpg"
   },
   {
-    "place_name": "우림동석실고분",
+    "place_name": "운림동석실고분",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://gwangju.grandculture.net/Image?localName=gwangju&id=GC600P04675&t=middle"
   },
   {
     "place_name": "장고분",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://www.todaygwangju.com/news/photo/202502/210071_199599_3053.jpg"
   },
   {
     "place_name": "무진고성",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2021/1118/IE002898727_STD.jpg"
   },
   {
     "place_name": "오백전",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://jeungsimsa.org/wp-content/uploads/2022/05/00000142875440682120191005124059333.jpg"
   },
   {
     "place_name": "경찰충혼탑",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"],
+    "image_path": "https://media.triple.guide/triple-cms/c_limit,f_auto,h_1024,w_1024/c6a52f94-0c20-45c3-9bbf-cfa5ef997f0b.jpeg"
   },
   {
     "place_name": "3.1운동기념비",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"],
+    "image_path": "https://cdn.enewstoday.co.kr/news/photo/201703/1017902_213610_5250.jpg"
   },
   {
     "place_name": "사적비군",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"],
+    "image_path": "https://ojsfile.ohmynews.com/PHT_IMG_FILE/2015/0728/IE001855019_PHT.jpg"
   },
   {
     "place_name": "오중렬선생상",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://minio.nculture.org/amsweb-opt/multimedia_assets/214/99368/131961/c/%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C-%EC%98%A4%EC%A4%80%EC%84%A0_%EC%9A%A9%EC%A7%84%EC%A0%95%EC%82%AC_%EC%98%A4%EC%A4%91%EB%A0%AC-%EC%84%A0%EC%83%9D-%EB%8F%99%EC%83%81-%282%29-medium-size.jpg"
   },
   {
     "place_name": "남평문씨쌍효문",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=219f76d3-d046-43f3-bea2-55013151a743"
   },
   {
     "place_name": "정려비각",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://minio.nculture.org/amsweb-opt/multimedia_assets/190/99344/131035/c/%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C-%EC%B6%A9%ED%9A%A8%EB%8F%99%EC%A0%95%EB%A0%A4%EB%B9%84%EA%B0%81_%EC%A0%95%EB%A9%B4-%282%29-medium-size.jpg"
   },
   {
     "place_name": "용아생가",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2022/0504/IE002985001_STD.JPG"
   },
   {
     "place_name": "우일선사택",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://www.cnews.or.kr/news/photo/202404/2794_3206_3013.jpg"
   },
   {
     "place_name": "이장우가옥",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://img6.yna.co.kr/etc/inner/KR/2023/03/29/AKR20230329068500054_01_i_P4.jpg"
   },
   {
     "place_name": "최승효가옥",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://pbs.twimg.com/media/DFeogp3VwAADB14.jpg"
   },
   {
     "place_name": "충민사",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://bbkk.kr/d/t/1/1453_DSC_1442.jpg"
   },
   {
     "place_name": "충장사",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/04/3367204_image2_1.jpg"
   },
   {
     "place_name": "월봉서원",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://www.gwangsan.go.kr/imageView/BDF61qRDS8INqgfsd57eRKojaLjJBMMnHajRN7Kl3bE="
   },
   {
     "place_name": "광주어린이대공원",
     "place_category": "일반유원지/일반놀이공원",
-    "themes": ["가족과함께", "활기찬", "가볍게"]
+    "themes": ["가족과함께", "활기찬", "가볍게"],
+    "image_path": "https://news.ikbc.co.kr/data/kbc/image/2023/03/22/kbc202303220096.800x.0.jpg"
   },
   {
     "place_name": "광주호호수생태원",
     "place_category": "일반유원지/일반놀이공원",
-    "themes": ["가족과함께", "활기찬", "가볍게"]
+    "themes": ["가족과함께", "활기찬", "가볍게"],
+    "image_path": "https://news.nateimg.co.kr/orgImg/cb/2025/04/27/202504251437126674_0.jpg"
   },
   {
     "place_name": "지산유원지",
     "place_category": "일반유원지/일반놀이공원",
-    "themes": ["가족과함께", "활기찬", "가볍게"]
+    "themes": ["가족과함께", "활기찬", "가볍게"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/92/2755292_image2_1.jpg"
   },
   {
     "place_name": "충현원",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://news.kbs.co.kr/data/news/2012/04/01/2457506_6dq.jpg"
   },
   {
     "place_name": "일곡그린큰숲마을",
@@ -189,21 +224,23 @@
     "place_category": "문화시설",
     "themes": ["감성", "조용한", "힐링"]
   },
-
   {
     "place_name": "아시아음식거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMTZfMTM4%2FMDAxNzAyNjg0NzE4Mzgz.YFLsLBuki98Z6LRjli_7wDCDvAKjKi1l0RDq5DhVnWUg.owKJiTAO_RDT7a4wDJdPnvt0Tp_3TJVKRLEMwEhNA08g.JPEG.sinbongj%2F3-4.jpg&type=sc960_832"
   },
   {
     "place_name": "송산유원지",
     "place_category": "일반유원지/일반놀이공원",
-    "themes": ["가족과함께", "활기찬", "가볍게"]
+    "themes": ["가족과함께", "활기찬", "가볍게"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/76/3366576_image2_1.jpg"
   },
   {
     "place_name": "서오층석탑",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://cdn.welfarehello.com/naver-blog/production/gwangjunamgu/2023-10/223249598361/gwangjunamgu_223249598361_12.jpg"
   },
   {
     "place_name": "동오층석탑",
@@ -213,27 +250,32 @@
   {
     "place_name": "석조여래좌상",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://gwangju.grandculture.net/Image?localName=gwangju&id=GC600P08777&t=middle"
   },
   {
     "place_name": "충효동도요지",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/85/3473685_image2_1.jpg"
   },
   {
     "place_name": "무등산주상절리대",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은", "힐링"],
+    "image_path": "https://img.khan.co.kr/news/2018/04/16/l_2018041701001987600161231.webp"
   },
   {
     "place_name": "화훼관광단지",
     "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMjAzMTFfMTIg/MDAxNjQ2OTk2NjkyNDk3.dIqau4Ov9YtZ_13ioGBjedLz_uYiraU8GXHhXOUwtjgg.p10bA_Va9F2lCb0Qsokq5P4mMsSxOMq3F70xeW6kBpkg.JPEG.huhajung/20220311_135302_HDR.jpg?type=w800"
   },
   {
     "place_name": "청동기시대집자리유적",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMDExMjlfMjY3/MDAxNjA2NjIyMTc1ODA2.ymc-qcX7Y9HPQR07LSEVfV_ucYiVuXFH1_knpzjIRVAg.mUS0QglefwvWZEvBzR1h2zj7up1AcGty1esSdWtAd1Mg.JPEG.huhajung/3Q0A3239.JPG?type=w800"
   },
   {
     "place_name": "무진고성",
@@ -243,122 +285,147 @@
   {
     "place_name": "소쇄원",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://minio.nculture.org/amsweb-opt/multimedia_assets/221/15772/17283/c/15772-medium-size.jpg"
   },
   {
     "place_name": "명옥헌",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyNDA4MjhfMTE4/MDAxNzI0ODM2MTIxNDgy.dSh4uKp4UucRVDLacvZjUgngy4q0StwJUsTXieASNMgg.uxfTalFMOeTNZgUGzaqcW85uWAOQXorM4kOujnGKw_Ig.JPEG/%EB%AA%85%EC%98%A5%ED%97%8C-29.jpg?type=w800"
   },
   {
     "place_name": "삼거동고인돌군",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/49/2493549_image2_1.jpg"
   },
   {
     "place_name": "범세동선생묘",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://m1.daumcdn.net/cfile275/image/255EE74B54A6810116A0F6"
   },
   {
     "place_name": "만취정",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FuMjkI%2FbtqXYpaI9ys%2F9eTaLctsv0lNq1GzoURGo1%2Fimg.jpg"
   },
   {
     "place_name": "양송천묘역",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://image.xn--ok0b236bp0a.com/content_travel/2020021411221015816469303228.jpg"
   },
   {
     "place_name": "용진정사",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://minio.nculture.org/amsweb-opt/multimedia_assets/214/99368/131977/c/%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C-%EC%98%A4%EC%A4%80%EC%84%A0_%EC%9A%A9%EC%A7%84%EC%A0%95%EC%82%AC_%EC%9A%A9%EC%A7%84%EC%98%81%EB%8B%B9_%EC%A0%95%EB%A9%B4-medium-size.jpg"
   },
   {
     "place_name": "명화동장고분",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://gwangju.grandculture.net/Image?localName=gwangju&id=GC600P08308&t=middle"
   },
   {
     "place_name": "양씨삼강문",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://blog.kakaocdn.net/dn/KDEX1/btsiaEMXpj4/Ud7gg4RgLUpeXfMJZxUn91/img.png"
   },
   {
     "place_name": "빙월당",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMzA3MDNfNjYg/MDAxNjg4MzcwMjY5NDIy.PDsOigaDxamG2hGgMaQ09q2guxmZpYfJdzO4sBx-ckUg.mt6isqteNw3H9reeRnRgAzwd4vWXwV58q4V38ZB98akg.JPEG.wella5442/SE-694e1730-6686-43a7-9e62-4e8cefce3d62.jpg?type=w800"
   },
   {
     "place_name": "호가정",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://media.triple.guide/triple-cms/c_limit,f_auto,h_1024,w_1024/df40e22d-8a69-45fd-90fb-6a2fce8ed768.jpeg"
   },
   {
     "place_name": "김봉호가옥",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://minio.nculture.org/amsweb-opt/multimedia_assets/152/85598/90878/c/%EA%B4%91%EC%A3%BC-%EA%B9%80%EB%B4%89%ED%98%B8%EA%B0%80%EC%98%A5_%EC%82%AC%EB%9E%91%EC%B1%84-%281%29-medium-size.jpg"
   },
   {
     "place_name": "취병조형유허비",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://minio.nculture.org/amsweb-opt/multimedia_assets/49/73247/71469/c/%EA%B4%91%EC%A3%BC%EC%8B%9C-%EA%B4%91%EC%82%B0%EA%B5%AC_%EC%B7%A8%EB%B3%91-%EC%A1%B0%ED%98%95-%EC%9C%A0%ED%97%88%EB%B9%84-%282%29-medium-size.jpg"
   },
   {
     "place_name": "용두동지석묘",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMDAxMjlfMTQx/MDAxNTgwMjgxNDcwNjY1.ikbekWR4tn6yhQYHfY1TU5t3PwXsL_200jDjeO9ozpYg.XQaRUbpfWI5TFIW3AXats0timl7uccD5oMliJvi5Fzwg.JPEG.okay4444/%EC%A7%80%EC%84%9D%EC%A0%84.JPG?type=w800"
   },
   {
     "place_name": "수완동왕버들",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://blog.kakaocdn.net/dn/cru2FB/btsjnHaqjnB/LFUcxOP67gHeUN1oiaA6I0/img.png"
+
   },
   {
     "place_name": "만귀정",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "http://gjstory.or.kr/__upload/user/M7acf028/size_1513059847_4190.jpg"
   },
   {
     "place_name": "부용정",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/18/3367718_image2_1.jpg"
   },
   {
     "place_name": "칠석동은행나무",
     "place_category": "역사/유적지",
-    "themes": ["조용한", "힐링", "혼자가기좋은"]
+    "themes": ["조용한", "힐링", "혼자가기좋은"],
+    "image_path": "https://tour.gwangju.go.kr/uploads/tour/info/culture/201806190328343122.jpg"
   },
   {
     "place_name": "고원희가옥",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://tour.gwangju.go.kr/uploads/tour/info/history/thumb/201805150507029610.jpg"
   },
   {
     "place_name": "풍영정",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://image.xn--ok0b236bp0a.com/content_travel/2020021411190515816467453432.jpg"
   },
   {
     "place_name": "무양서원",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://tour.gwangju.go.kr/uploads/tour/info/history/201806120358575893.jpg"
   },
   {
     "place_name": "입석마을입석",
     "place_category": "역사/유적지",
-    "themes": ["조용한", "혼자가기좋은", "힐링"]
+    "themes": ["조용한", "혼자가기좋은", "힐링"],
+    "image_path": "https://minio.nculture.org/amsweb-opt/multimedia_assets/48/73246/71467/c/%EA%B4%91%EC%A3%BC%EC%8B%9C-%EA%B4%91%EC%82%B0%EA%B5%AC_%EC%9E%85%EC%84%9D%EB%A7%88%EC%9D%84%EC%9E%85%EC%84%9D-%287%29-medium-size.jpg"
   },
   {
     "place_name": "필문이선제부조묘",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://gwangju.grandculture.net/Image?localName=gwangju&id=GC600P08701&t=middle"
   },
   {
     "place_name": "괘고정수",
     "place_category": "역사/유적지",
-    "themes": ["조용한", "힐링", "혼자가기좋은"]
+    "themes": ["조용한", "힐링", "혼자가기좋은"],
+    "image_path": "lqGNEXgMDo3vLQCmw0QwZMdYoo1hqz9IKh12itNF1i5XdzxDf_CYWhauWwxdGnubqVtBMl0Q7OHxD2VUebRS9Y8jn4ptMyVfOIuV0BTm4WiIArkUq3qe9wy4erk_J5A06pHOKHqIOXzEl2qQuzbuukao5Bsn1tqikiZcE5e_rCAdqTV_72HFvamRu98fpcP_XTggnA"
   },
   {
     "place_name": "광주신창동유적지",
@@ -368,17 +435,20 @@
   {
     "place_name": "병천사",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://blog.kakaocdn.net/dn/rakK2/btsgBGSnwpx/trdZISTNbcr9k8m0m2gEWk/img.png"
   },
   {
     "place_name": "양과동정",
     "place_category": "역사/유적지",
-    "themes": ["조용한", "전통적인", "혼자가기좋은"]
+    "themes": ["조용한", "전통적인", "혼자가기좋은"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/52/3454552_image2_1.png"
   },
   {
     "place_name": "김용학가옥",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://minio.nculture.org/amsweb-opt/multimedia_assets/153/85599/90923/c/%EA%B4%91%EC%A3%BC-%EA%B9%80%EC%9A%A9%ED%95%99%EA%B0%80%EC%98%A5_%EC%97%B0%ED%8C%8C%EC%A0%95-%282%29-medium-size.jpg"
   },
   {
     "place_name": "정지장군환삼",
@@ -388,62 +458,74 @@
   {
     "place_name": "광주십신사지석불",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/20150421_266/jcjkks_1429627337823y2YDe_JPEG/20150421-DSC05654.jpg?type=w420"
   },
   {
     "place_name": "광주십신사지석비",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://www.jnnews.co.kr/data/cheditor4/2108/ba1d1f9308cdef33c5a7c7f9036e141c83b32f08.JPG"
   },
   {
     "place_name": "광주향교",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/45/3368445_image2_1.jpg"
   },
   {
     "place_name": "오지호가옥",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://gwangju.grandculture.net/Image?localName=gwangju&id=GC600P04538&t=middle"
   },
   {
     "place_name": "정지장군예장석묘",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://www.todaygwangju.com/news/photo/202108/104008_90136_4216.jpg"
   },
   {
     "place_name": "고내상성지",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA4MjNfMjU2%2FMDAxNTk4MTg0MDgzOTc3.rFBo2ovmLOhFLYojWMn8okSy5NyX7_aqTw6uW1W5rgYg.TpMtn64HpOAq_ik0gdopnIbIMB2cHZ-XiULgEK0TtA0g.JPEG.sinbongj%2F2-2.jpg&type=sc960_832"
   },
   {
     "place_name": "전상의장군예장석묘",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://upload.wikimedia.org/wikipedia/commons/3/35/%EC%A0%84%EC%83%81%EC%9D%98%EC%9E%A5%EA%B5%B0%EC%98%88%EC%9E%A5%EC%84%9D%EB%AC%98.jpg"
   },
   {
     "place_name": "허백련춘설헌",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://news.nateimg.co.kr/orgImg/ch/2022/08/20/B23U6QESQRHYFBSITZQTTCBEI4.jpg"
   },
   {
     "place_name": "증심사삼층석탑",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://jeungsimsa.org/wp-content/uploads/2022/05/2K4A7095-scaled.jpg"
   },
   {
     "place_name": "충효동왕버들",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "http://gjstory.or.kr/__upload/resources/YF96a6c61/1515576901_9458.jpg"
   },
   {
     "place_name": "광주비엔날레",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://www.hangyo.com/data/photos/20240937/art_1726041302333_e8bdac.jpg"
   },
   {
     "place_name": "광주국제영어마을",
     "place_category": "일반관광지",
-    "themes": ["가볍게", "힐링", "감성"]
+    "themes": ["가볍게", "힐링", "감성"],
+    "image_path": "http://gjvillage.co.kr/gbbs/bbs/img_popup.php?db=album&id=1583&ix=1&width=4050&height=3048"
   },
   
   {
@@ -464,17 +546,20 @@
   {
     "place_name": "이재만가옥",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "http://www.gjsgcc.or.kr/__files/tmp/1982362006_8e7c97ae.jpg"
   },
   {
     "place_name": "패션의거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://gwangju.grandculture.net/Image?localName=gwangju&id=GC600P06399"
   },
   {
     "place_name": "서창한옥체험장",
     "place_category": "일반관광지",
-    "themes": ["감성", "가족과함께", "가볍게"]
+    "themes": ["감성", "가족과함께", "가볍게"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyNDAyMDNfMTI5/MDAxNzA2OTQ3NTI5ODM0.fEocGKUgYH-2imU73s2Xtfw3szpdgpFC_IRkpKdtWBQg.6_c75n_SQF9pZgA08xERI6Vtt8Dl1BnBME3ehqQj7AEg.JPEG.huhasim/20240202_125608.jpg?type=w800"
   },
   {
     "place_name": "예암서원",
@@ -484,7 +569,8 @@
   {
     "place_name": "불로동웨딩의거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMTA2MDJfMjgx/MDAxNjIyNTk3NjQxMDEw.pmWpCLsafUBxl6GI258OFvbd0SYdwyJreJE9OdlmySIg.TKXgFDZ1Tl-5uM5dWfZEwyfIQAuQFVQ7lKX7tUUZok8g.JPEG.tiffani48/14702.jpg?type=w800"
   },
   {
     "place_name": "양송천묘역",
@@ -494,12 +580,14 @@
   {
     "place_name": "무등산옛길",
     "place_category": "일반관광지",
-    "themes": ["가족과함께", "가볍게", "힐링"]
+    "themes": ["가족과함께", "가볍게", "힐링"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAxNzEwMDZfMTk4/MDAxNTA3MjMyMTA4OTY5.-U5xuVrAruNlK2_XiseOc5SAH1pNxalZUrCq3VPaPgkg.GKAHlGMH4KUvTwnUjrFW1Idv1KTIPf4pmNMwdjgDn9Qg.JPEG.sjj85300/20171005_101919.jpg?type=w800"
   },
   {
     "place_name": "운림제",
     "place_category": "일반관광지",
-    "themes": ["감성", "가족과함께", "힐링"]
+    "themes": ["감성", "가족과함께", "힐링"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMjA2MjVfNTQg/MDAxNjU2MTI4NjY5NzI1.UMULgy07YzET6VfSt5zA0JndHPX-UjC8PpBgGaGUxQ4g.9c7kvYqf5iceIqoJmSPqsZ0vxQfAW7M9C0SwTEhm2Qog.JPEG.mamafud/SE-862a27e8-6c55-4522-a6aa-8903e9bdc74a.jpg?type=w800"
   },
   {
     "place_name": "플라잉키즈",
