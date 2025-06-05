@@ -18,31 +18,6 @@
     <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.17/index.global.min.js'></script>
     <script src="https://kit.fontawesome.com/21e8d1f7a4.js" crossorigin="anonymous"></script>
 
-
-    <style>
-      #calendar {
-              width: 300px;
-              height: 400px;
-      }
-      .fc .fc-toolbar-title{
-        font-size: 25px !important; 
-      }
-      div.fc-scroller{
-        opacity:1.0;
-      }
-  
-      #applyBtn{
-          padding: 2px 5px;
-          border-radius: 10%;
-          color: yellowgreen; 
-          margin-right: 30px;
-          background-color: black;
-      }
-      #applyBtn:hover{
-        cursor: pointer;
-        border: 1px solid yellowgreen;
-      } 
-    </style>
     <link rel="stylesheet" href="{% static 'main/css/style_new.css' %}" />
   </head>
 
@@ -94,7 +69,7 @@
         <div style="display: flex">
           <form id="chat-form">
             <input type="text" name="message" id="input" placeholder="채팅을 입력하세요." />
-            <button type="button"><span class="material-symbols-outlined">send</span></button>
+            <button type="button" id="btn-send"><span class="material-icons">send</span></button>
           </form>
         </div>
       </div>
