@@ -47,7 +47,7 @@
     "themes": ["조용한", "가족과함께", "힐링"]
   },
   {
-    "place_name": "장열사",
+    "place_name": "장렬사",
     "place_category": "역사/유적지",
     "themes": ["전통적인", "조용한", "혼자가기좋은"],
     "image_path": "https://www.hiks.or.kr/attach/board/15/content/20191029161722it1HYe5qyi6WBJ4tNNWK.jpg"
@@ -280,7 +280,8 @@
   {
     "place_name": "무진고성",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2021/1118/IE002898727_STD.jpg"
   },
   {
     "place_name": "소쇄원",
@@ -430,7 +431,8 @@
   {
     "place_name": "광주신창동유적지",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://image.xn--ok0b236bp0a.com/content_travel/2020021417395015816695909528.jpg"
   },
   {
     "place_name": "병천사",
@@ -453,7 +455,8 @@
   {
     "place_name": "정지장군환삼",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://www.todaygwangju.com/news/photo/202108/104008_90136_4216.jpg"
   },
   {
     "place_name": "광주십신사지석불",
@@ -564,7 +567,8 @@
   {
     "place_name": "예암서원",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://bbkk.kr/d/t/2/2438_%EA%B2%BD%EB%82%A8%EA%B9%80%ED%95%B4%EC%98%88%EC%95%94%EC%84%9C%EC%9B%90-%ED%96%89%EB%B3%B5%ED%95%9C%EC%9D%B4%EB%B8%8C(45).jpg"
   },
   {
     "place_name": "불로동웨딩의거리",
@@ -575,7 +579,8 @@
   {
     "place_name": "양송천묘역",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://image.xn--ok0b236bp0a.com/content_travel/2020021411221015816469303228.jpg"
   },
   {
     "place_name": "무등산옛길",
@@ -602,32 +607,38 @@
   {
     "place_name": "승촌보캠핑장",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://gocamping.or.kr/upload/camp/2220/thumb/thumb_1000_2356UM0LJdBpp4M62a5iF61d.jpg"
   },
   {
     "place_name": "국립광주과학관",
     "place_category": "문화시설",
-    "themes": ["감성", "가볍게", "힐링"]
+    "themes": ["감성", "가볍게", "힐링"],
+    "image_path": "https://www.sciencecenter.or.kr/site/kor/pbs/images/sub/science_top.jpg"
   },
   {
     "place_name": "광주건축자재의거리",
     "place_category": "일반관광지",
-    "themes": ["활기찬", "가볍게", "가족과함께"]
+    "themes": ["활기찬", "가볍게", "가족과함께"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMDA0MjFfMTQ1/MDAxNTg3NDM0NzM3MTYx.4pgw3ENWEVhHSKzlehwAdZ_YCt0vRavTxnD0Q7ph7O0g.nqHM1z4Htx42SlaHdCFKZr378S-rWdJO71gnQbzQn6gg.JPEG.gjbukgu/SE-6184c0c8-b4c6-44a5-8b30-8e7334d04584.jpg?type=w800"
   },
   {
     "place_name": "만주사",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAyMjdfMTM4%2FMDAxNjc3NDU5NTA1MzQ0.aXywyN_83NRbe9pFNorcwD6ZCvE6ykJZmTEuRrW1Fc4g.w4BNo5blH67wa61YWzvcLQW0fqw-Mmi9ojgNPFX_k7Ig.JPEG.huhasim%2F035A6379.JPG"
   },
   {
     "place_name": "뽀로로파크",
     "place_category": "일반관광지",
-    "themes": ["가족과함께", "활기찬", "가볍게"]
+    "themes": ["가족과함께", "활기찬", "가볍게"],
+    "image_path": "http://eunmin.co.kr/uploaded/board/project4/_75b4faaccea0a13056195eb41105c0341.jpg"
   },
   {
     "place_name": "빛고을천문대",
     "place_category": "일반관광지",
-    "themes": ["가족과함께", "조용한", "가볍게"]
+    "themes": ["가족과함께", "조용한", "가볍게"],
+    "image_path": "https://imgnews.pstatic.net/image/421/2023/09/21/0007065896_001_20230921151618722.jpg"
   },
   {
     "place_name": "세심폭포",
@@ -637,22 +648,26 @@
   {
     "place_name": "병천사서원",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMjA1MzFfMTEz/MDAxNjUzOTgyMTkzNjMw.8fJj2b7m7zr-U9MgQmBJv5V1m6yb2__-bwafouwsnK0g.tbPVUSdyZR57nRUOMxn7UNaCZgpsoERyVmU7tYyKfNwg.JPEG.iloveyou915/P20220531_150755279_74C313B7-D878-43A9-9288-1F2E34ABF5A5.jpg"
   },
   {
     "place_name": "전남향교전교실",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/45/3368445_image2_1.jpg"
   },
   {
     "place_name": "용추폭포",
     "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"],
+    "image_path": "https://blog.kakaocdn.net/dn/EnBUX/btsG5s90iiR/HSMV2QqjqkdiekqsvZo4U1/img.jpg"
   },
   {
     "place_name": "윤상원생가",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://cdn.gjdream.com/news/photo/202404/642562_246394_585.jpg"
   },
   {
     "place_name": "무등파크랜드",
@@ -662,12 +677,14 @@
   {
     "place_name": "삼연주말농장",
     "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAxNzExMTZfMTU0/MDAxNTEwNzg0NjE4MDgx.7vqqRK_cGiX3XIF9UlBM94CfUQIsMdz09nKC-zduWKgg.XC4bauc9ZDGKpp0K3nsiSu0cdoUPjUc5T06NFEu0y8Mg.JPEG.kabek/20171111_142620.jpg?type=w800"
   },
   {
     "place_name": "남광주역사테마파크",
     "place_category": "일반관광지",
-    "themes": ["감성", "활기찬", "가족과함께"]
+    "themes": ["감성", "활기찬", "가족과함께"],
+    "image_path": "https://cdn.namdonews.com/news/photo/201303/337681_7910_5323.JPG"
   },
   {
     "place_name": "열지묘기념비",
@@ -677,132 +694,158 @@
   {
     "place_name": "광주송정떡갈비골목",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://blog.kakaocdn.net/dn/6Mg3A/btrfPXaSuSK/UHEKgNvbiLdtTAn8GX0aA0/img.jpg"
   },
   {
     "place_name": "무돌길쉼터",
     "place_category": "일반관광지",
-    "themes": ["힐링", "조용한", "가족과함께"]
+    "themes": ["힐링", "조용한", "가족과함께"],
+    "image_path": "https://netgravity.kr/boardImage/netgravity/20240928/MC40OTI4MDUwMCAxNzI3NDUzMDkz.jpeg"
   },
   {
     "place_name": "첨단원조먹자골목",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyNDA2MzBfMTQ4/MDAxNzE5NzE5OTE4Mzg5.sJnhtCkwp9WV-o4G4ALnuYa6zuesE7SKrRMayDCDsa4g.jXtPhyda8Cy9zqv2E3t1Lalv857VKlduqQkgEzgErTsg.JPEG/20240624_123047.jpg?type=w800"
   },
   {
     "place_name": "광주북구무등산수박마을",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMjA4MjFfMTM4/MDAxNjYxMDg1MzU1MjU1.8kSRvQp6zr-T1rSe6HHJWL5LybWtMIh3b11tKHiGbaMg.9GMZepaWvl3oE1kVaTwR4YSQOotwQU2pwH-vLosogI8g.JPEG.uniqueplace_/SE-0690307c-214b-11ed-82f6-6511420d855e.jpg?type=w800"
   },
   {
     "place_name": "광주서구상무우미아트빌",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMjA0MjJfMjAx/MDAxNjUwNTg5ODUxMDE4.K-C-A8ZMzEhuYIWQUvjksyLIVx32Dphh-a28W_I7BaIg.vqex6wCH4_2jpjHNramySHadzyAyAKhe14e5FnIaHe4g.JPEG.quadbox/%EF%BB%BF%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C_%EC%84%9C%EA%B5%AC_%EC%8C%8D%EC%B4%8C%EB%8F%99_%EC%83%81%EB%AC%B4%EC%9A%B0%EB%AF%B8%EC%95%84%ED%8A%B8%EB%B9%8C2%EC%B0%A8_100.94%E3%8E%A1(30%ED%8F%89)_%EC%9D%B8%ED%85%8C%EB%A6%AC%EC%96%B4%ED%95%84%EB%A6%84_%EC%8B%9C%EA%B3%B5%ED%9B%84%EA%B8%B0-%EC%A0%84%EA%B2%BD.jpg?type=w800"
   },
   {
     "place_name": "인도아선교사사택",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://dh.aks.ac.kr/~metaArchive/gwangju/2023/%EC%9D%B8%EB%8F%84%EC%95%84/%EC%9D%B8%EB%8F%84%EC%95%84_%EC%84%A0%EA%B5%90%EC%82%AC_%EC%82%AC%ED%83%9D.jpg"
   },
   {
     "place_name": "브라운선교사사택",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAyMTFfMjc5%2FMDAxNjc2MTI0OTg3OTkw.VTxblCNW2AD-NB2WHw6eKdFwsoSwvjoRHdkJJsJw5FMg.z7jnS4zfwFHqAOY7R5lfs4nGbuA1zpEKAcWYoaR4hG4g.JPEG.skssnrnwp%2FP20221208_143145360_F7155EAC-7A21-4F90-9C5F-169ED68CE043.livephoto.zip.jpg&type=sc960_832"
   },
   {
     "place_name": "허철선선교사사택",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://www.cnews.or.kr/news/photo/202403/2780_3186_2118.jpg"
   },
   {
     "place_name": "피터슨선교사사택",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"]
+    "themes": ["전통적인", "조용한", "혼자가기좋은"],
+    "image_path": "https://visityangnim.kr/wp-content/uploads/2021/08/%ED%94%BC%ED%84%B0%EC%8A%A8%EC%84%A0%EA%B5%90%EC%82%AC%ED%83%9D.jpg"
   },
   {
     "place_name": "원당산전망대",
-    "place_category": "일반관광지지",
-    "themes": ["감성", "조용한", "가볍게"]
+    "place_category": "일반관광지",
+    "themes": ["감성", "조용한", "가볍게"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMDA3MTJfMjA3/MDAxNTk0NTU2ODIwMjM0.X9VpjyMgl2UfUpsacWRScteVq-xqrkiQCxHZqKxawpMg.qt1VN4vUQ2kNDqZLUgficqhN6OA6WlAK_McnmsD8cgAg.JPEG.huhasim/20200523_103034.jpg?type=w800"
   },
   {
     "place_name": "무등파크관광호텔무등산리프트모노레일",
     "place_category": "일반관광지",
-    "themes": ["가족과함께", "감성", "가볍게"]
+    "themes": ["가족과함께", "감성", "가볍게"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/92/2755292_image2_1.jpg"
   },
   {
     "place_name": "무등산보리밥거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://cdn.welfarehello.com/naver-blog/production/dodreamgj/2025-04/223832410566/dodreamgj_223832410566_1.jpg?f=webp&q=80&w=800"
   },
   {
     "place_name": "충장로거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://cdn.newsfreezone.co.kr/news/photo/202111/343165_329215_4443.jpg"
   },
   {
     "place_name": "무등산평촌명품마을",
     "place_category": "일반관광지",
-    "themes": ["가족과함께", "힐링", "가볍게"]
+    "themes": ["가족과함께", "힐링", "가볍게"],
+    "image_path": "https://netgravity.kr/boardImage/netgravity/20240928/MC4yODc1MzIwMCAxNzI3NDUyOTc0.jpeg"
   },
   {
     "place_name": "광주시민의숲야영장",
     "place_category": "야영장",
-    "themes": ["힐링", "조용한", "가족과함께"]
+    "themes": ["힐링", "조용한", "가족과함께"],
+    "image_path": "https://img1.newsis.com/2025/04/25/NISI20250425_0020786089_web.jpg"
   },
   {
     "place_name": "광주자동차의거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://image.ytn.co.kr/general/jpg/2021/1120/202111200528450852_t.jpg"
   },
   {
     "place_name": "천제단",
     "place_category": "역사/유적지지",
-    "themes": ["감성", "조용한", "가볍게"]
+    "themes": ["감성", "조용한", "가볍게"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAxNzA2MDdfODcg/MDAxNDk2Nzk3MTU2Nzkx.6_m1VPpNFgmTbCVmZT06_QUflvDrqIlfAjXIS-3NUN4g.hce-EnZlWC2A3ZnO38YPqHEGTOBid00fsQMAypzbwJEg.JPEG.uhak_gj/%EB%AC%B4%EB%93%B1%EC%82%B0_%EC%B2%9C%EC%A0%9C%EB%8B%A8_7.JPG?type=w800"
   },
   {
     "place_name": "동학농민혁명기념비",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2024/0308/IE003269916_STD.jpg"
   },
   {
     "place_name": "광주동학농민혁명기념공원",
     "place_category": "레저/스포츠",
-    "themes": ["활기찬", "가족과함께", "가볍게"]
+    "themes": ["활기찬", "가족과함께", "가볍게"],
+    "image_path": "https://www.1894.or.kr/main/img/sub/77/guide_museum_01.jpg"
   },
   {
     "place_name": "더하기센터",
     "place_category": "일반관광지",
-    "themes": ["감성", "조용한", "가볍게"]
+    "themes": ["감성", "조용한", "가볍게"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMjEyMjJfNDQg/MDAxNjcxNjcyODM3Mjgw.jJRZrMKsmIjoQa7haBGSnlxlur-x-_O-214r8EKvBV4g.PR5LWX9iJnVDwTAdoSmm83QRXTHNGFTFnsdMk5lwF7Eg.JPEG.hope5kwak/20221210%EF%BC%BF171656.jpg?type=w800"
   },
   {
     "place_name": "주노글램핑",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20180803_213%2F15332713900246SNaw_JPEG%2FqnlEYXc5dWLil8FsLZH16EOa.JPG.jpg"
   },
   {
     "place_name": "한솔농장",
     "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"],
+    "image_path": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20151125_81%2F1448429099405O0mLk_JPEG%2F167069635735810_5.jpeg"
   },
   {
     "place_name": "매월농장",
     "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMTA5MDlfOCAg/MDAxNjMxMTY5NzE5ODQ5.k-Dqnwi0pJNGl90ed_A9ShcqgjleyAj15DghVvtLupEg.5EWyeqphtyvF_T7VcETJsDfGXKJEm7xnEPeWm_s3soQg.JPEG.love25chodo/KakaoTalk_20210908_135558669_19.jpg?type=w800"
   },
   {
     "place_name": "조대장미의거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDAxMjNfMjIy%2FMDAxNTc5NzY3NDk3NjEz.0wUj5jI8FYhpCNiC-IwRBJjw8SH9YIlYiQwh6tFds8cg.KF_fWWHYazQQMF8vr1KESuGOht2PNyoHe1Yah8FV7tgg.JPEG.chosun_ross%2FKakaoTalk_Photo_2020-01-23-17-13-04.jpeg"
   },
   {
     "place_name": "너릿재유아숲공원",
     "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
+    "themes": ["힐링", "조용한", "가볍게", "가족과함께"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/12/3366812_image2_1.jpg"
   },
   {
     "place_name": "안전체험디자인연구소",
     "place_category": "일반관광지",
-    "themes": ["감성", "조용한", "가볍게"]
+    "themes": ["감성", "조용한", "가볍게"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMjA0MzBfMjg2/MDAxNjUxMzA4MTUzODY4.zkWziVzbGbzDy0y6oEYO-v_rjM_sgnW-LC5VYsmCv2Ig.wCn2XfNadHavOvnuDCwhhFYnde9frFDYxQ57wtd_5Z4g.JPEG.faithonly0/1651308143505.jpg?type=w800"
   },
   {
     "place_name": "무등산자락길잡이협동조합",
@@ -812,43 +855,50 @@
   {
     "place_name": "빛고을농촌테마공원",
     "place_category": "레저/스포츠",
-    "themes": ["활기찬", "가족과함께", "가볍게"]
+    "themes": ["활기찬", "가족과함께", "가볍게"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/02/2752602_image2_1.JPG"
   },
   {
     "place_name": "광주오리요리의거리",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://www.bluer.co.kr/images/es_5f7617ea354e49f0bfde5bdebf1c0c8d.jpg"
   },
   {
     "place_name": "광주패밀리랜드카라반캠핑장",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://gocamping.or.kr/upload/camp/7603/thumb/thumb_1000_1489BPkl3ATqnOw1S3i5MCoK.jpg"
   },
-  
   {
     "place_name": "소태하늘체험농장",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20230928_276%2F16958585955557GL4z_JPEG%2FKakaoTalk_20230928_084007512.jpg"
   },
   {
     "place_name": "동리단길",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDExMDVfMTQ4%2FMDAxNzMwNzk5ODAxMjgz.mThBrMZ8JaMpYbOmTqvujjLVJdGHgdxHUAm_ndb7yE8g.mCTo0NXMk3BhkppYHZM3R91hyu5dsIMM7-XhCsUmHnwg.JPEG%2F1730799462607%25A3%25AD6.jpg"
   },
   {
     "place_name": "청춘발산마을",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/83/2675683_image2_1.png"
   },
   {
     "place_name": "성산수족관",
     "place_category": "문화시설",
-    "themes": ["감성", "가족과함께", "힐링"]
+    "themes": ["감성", "가족과함께", "힐링"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMDA0MjZfOTEg/MDAxNTg3ODgwMTIxMjg2.r5Xnrcz85dZ4ROWfdeuvVXkGlU2Do4nyvUGEAsueBXQg.p2xrcrmltGHeg4a_MASlhghfjXqWKkBhbN7vpvW2WZEg.JPEG.design_1810/KJS_5354.jpg?type=w800"
   },
   {
     "place_name": "유네스코민주인권로",
     "place_category": "일반관광지",
-    "themes": ["감성", "조용한", "가볍게"]
+    "themes": ["감성", "조용한", "가볍게"],
+    "image_path": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2024/1007/IE003358390_STD.jpg"
   },
   {
     "place_name": "글로리",
@@ -858,117 +908,139 @@
   {
     "place_name": "광주5G미디어실증체험관",
     "place_category": "문화시설",
-    "themes": ["감성", "가볍게", "힐링"]
+    "themes": ["감성", "가볍게", "힐링"],
+    "image_path": "https://tong.visitkorea.or.kr/cms/resource/06/3366706_image2_1.jpg"
   },
   {
     "place_name": "무등산전망대",
     "place_category": "일반관광지",
-    "themes": ["가족과함께", "가볍게", "힐링"]
+    "themes": ["가족과함께", "가볍게", "힐링"],
+    "image_path": "https://blog.kakaocdn.net/dn/bms4eQ/btsIXYFWi42/jazntwlTuDMKBqMieSkKek/img.jpg"
   },
   {
     "place_name": "광산구국민여가친환경오토캠핑장",
     "place_category": "문화시설",
-    "themes": ["힐링", "조용한", "가족과함께"]
+    "themes": ["힐링", "조용한", "가족과함께"],
+    "image_path": "https://gocamping.or.kr/upload/camp/8074/thumb/thumb_1000_0834FEa5GrO3fvuPmEjqbQdn.jpg"
   },
   {
     "place_name": "휴파크",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://gocamping.or.kr/upload/camp/8074/thumb/thumb_1000_0834FEa5GrO3fvuPmEjqbQdn.jpg"
   },
   {
     "place_name": "장미옥",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://files.ban-life.com/accommodation/2023/12/01efcd9e08-0acd-4060-ae3d-51d690d9d2a4.jpg"
   },
   {
     "place_name": "광주시립수목원",
     "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가족과함께", "가볍게"]
+    "themes": ["힐링", "조용한", "가족과함께", "가볍게"],
+    "image_path": "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/ORRYEPLFOZAN5AMSN2C2CKBI2I.jpg"
   },
   {
     "place_name": "창암마을",
-    "place_category": "일반관광지지",
-    "themes": ["감성", "조용한", "가볍게"]
+    "place_category": "일반관광지",
+    "themes": ["감성", "조용한", "가볍게"],
+    "image_path": "https://gwangju.grandculture.net/Image?localName=gwangju&id=GC600P00329&t=middle"
   },
   {
     "place_name": "국립광주과학관과학놀이관",
     "place_category": "문화시설",
-    "themes": ["감성", "가볍게", "힐링"]
+    "themes": ["감성", "가볍게", "힐링"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMjA0MTdfMTcy/MDAxNjUwMTU0NjgzOTA0.XzV7sZR3-6qv4bvCpx8T8oFSmb9l8UZ3Oko1JDBrmlUg.1JwqvrvPoVvh4jrHzZ19msDOgcjtc8RANfnVQJ8jrPkg.JPEG.chc3536/P20220415_101726166_FA2DB212-78BA-4E02-957F-69FB52403807.JPG?type=w800"
   },
   {
     "place_name": "식목일스테이",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20230828_3%2F1693149116022fp8We_JPEG%2FA2D16166-059D-4AAD-8A0E-145F991D6161.jpeg"
   },
   {
     "place_name": "내셔널지오글램핑",
     "place_category": "문화시설",
-    "themes": ["힐링", "감성", "가족과함께"]
+    "themes": ["힐링", "감성", "가족과함께"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTA1MTNfMTc2%2FMDAxNjIwODczMDUwMzcx.fnG7A9aCcDbus6VpqbuWZA8rpoREv7Kx5mCjl2wPRx8g.C46VAgO8lFUDKaUGINzIGAKoESzfRcOAZC5nlqNk6U0g.JPEG.leeheuijin%2FIMG%25A3%25DF20210511%25A3%25DF160457%25A3%25DF549.jpg"
   },
   {
     "place_name": "동명동한옥체험시설",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://www.gjw.or.kr/gdcsc/ytboard/data/gallery/image2_160525252662819300.jpg"
   },
   {
     "place_name": "유유한",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://images.stayfolio.com/system/pictures/images/000/075/936/original/b9b362cc80e5cb5ef749d69f52b38411ce455a8a.jpg?1623128155"
   },
   {
     "place_name": "백운광장스트리트푸드존",
     "place_category": "음식",
-    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"]
+    "themes": ["감성", "활기찬", "데이트코스", "인스타감성"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA5MzBfMzAw%2FMDAxNjY0NTE5MzkxMDY2.Rv0SQiuZlBcOadeD96p3BGdXpt_8oIpkSCKGUkoI74kg.J9xoM1Bul3GJCKq9q47OUCvdZ0dCSObr1XtKacc1aR8g.JPEG.gwangju_city%2F2.jpg"
   },
   {
     "place_name": "맥문동숲길",
     "place_category": "일반관광지",
-    "themes": ["감성", "조용한", "가볍게"]
+    "themes": ["감성", "조용한", "가볍게"],
+    "image_path": "https://mblogthumb-phinf.pstatic.net/MjAyMDA4MDVfMjkz/MDAxNTk2NjE2ODMzOTM1.NC7ju-T7j3X3OVJI-EFO9Y1srq6JQFo0sTUEysLE8pQg.PPrZmVL4nLUl8E1QDhs8iIlBSCdLvvonjiUsJzfJ2LYg.JPEG.huhasim/9.JPG?type=w800"
   },
   {
     "place_name": "패밀리랜드카라반캠핑장",
     "place_category": "문화시설",
-    "themes": ["힐링", "감성", "가족과함께"]
+    "themes": ["힐링", "감성", "가족과함께"],
+    "image_path": "https://gocamping.or.kr/upload/camp/7603/thumb/thumb_1000_1489BPkl3ATqnOw1S3i5MCoK.jpg"
   },
   {
     "place_name": "하녹1974",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20240709_264%2F1720491475819pl9qv_JPEG%2FKakaoTalk_Photo_2024-07-09-11-12-18_001.jpeg"
   },
   {
     "place_name": "광주솔로몬로파크",
     "place_category": "레저/스포츠",
-    "themes": ["활기찬", "가족과함께", "가볍게"]
+    "themes": ["활기찬", "가족과함께", "가볍게"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAzMDFfOTUg%2FMDAxNzA5MjkzNjk2MDE2.SPEqfrTsM3JgH3exdCkayC3E7xeoTEhGGlSzt2Iecokg.MD6BRV7GRXAUj4I4aAgvPZo8O51-ulMtgMsD8uhd4egg.JPEG%2FKakaoTalk_20240301_203124443_07.jpg"
   },
   {
     "place_name": "화담사",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://bbkk.kr/d/t/5/5082_DSC_0432.jpg"
   },
   {
     "place_name": "경장각",
     "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "힐링"]
+    "themes": ["전통적인", "조용한", "힐링"],
+    "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA4MjBfMjg3%2FMDAxNzI0MTI0MDI1NzYy.VrHPMotnLO-Kr8v0uoZvIYdalyJ2GymevLWXkD6bj4kg.kpENNJviWEkOIScKy3hDt_Lbp4z2Z1amidvy8pSm1acg.JPEG%2F20240813_093323.jpg"
   },
   {
     "place_name": "주노글램핑인광주",
     "place_category": "문화시설",
-    "themes": ["힐링", "감성", "가족과함께"]
+    "themes": ["힐링", "감성", "가족과함께"],
+    "image_path": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20180803_213%2F15332713900246SNaw_JPEG%2FqnlEYXc5dWLil8FsLZH16EOa.JPG.jpg"
   },
   {
     "place_name": "낭만글램핑",
     "place_category": "문화시설",
-    "themes": ["감성", "힐링", "조용한"]
+    "themes": ["감성", "힐링", "조용한"],
+    "image_path": "https://romanceglamping.co.kr/assets/pub/image/content/cafe01.jpg"
   },
   {
     "place_name": "양림동역사문화마을",
     "place_category": "문화시설",
-    "themes": ["전통적인", "감성", "조용한"]
+    "themes": ["전통적인", "감성", "조용한"],
+    "image_path": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/a4/5d/9e/street3.jpg?w=900&h=500&s=1"
   },
   {
     "place_name": "동명동한옥체험시설",
     "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"]
+    "themes": ["감성", "조용한", "힐링"],
+    "image_path": "https://www.gjw.or.kr/gdcsc/ytboard/data/gallery/image2_160525252662819300.jpg"
   }
 ]
-
