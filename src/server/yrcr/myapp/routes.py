@@ -26,7 +26,7 @@ def find_best_routes(candidates, coords, r):
 
     return results
 
-def rank_routes(routes, picked, alpha=1.0, beta=0.05):
+def rank_routes(routes, picked = [], alpha=1.0, beta=0.05):
     """
     주어진 루트 목록을 사용자 선호 장소와의 일치도 + 이동 거리 기준으로 랭킹.
 

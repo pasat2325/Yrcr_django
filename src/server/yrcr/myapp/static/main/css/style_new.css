@@ -2,7 +2,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    color: black;
+    color: rgb(255, 255, 255);
 }
 
 body {
@@ -34,12 +34,13 @@ body {
     position: fixed;
     top: 0;
     left: 0;
-    width: 330px;
+    width: 360px;
     height: 100%;
     margin-top: 70px;
     background-color: #253b23;
     padding: 20px 5px 0 5px;
     box-shadow: inset 2px 0 20px rgba(0, 0, 0, 0.5);
+    
 }
  .sidebar{
         position: sticky;
@@ -204,7 +205,8 @@ h1 {
 
 .user {
     margin-left: auto;
-    margin-right: 200px;
+    margin-right: 100px;
+    max-width: 80%;
     background-color: #262e2a;
     border: none;
     color: #ddd;
@@ -265,7 +267,7 @@ h1 {
 }
 
 #chat-form input[type="text"] {
-    width: 60%;
+    width: 80%;
     padding: 15px;
     border: 1px solid #ccc;
     color: white;
@@ -425,4 +427,32 @@ h1 {
         padding-left: 10px;
     }
 
-    
+
+.schedule-card{
+    background:#1e2521;
+    border:1px solid #4e534e;
+    border-radius:12px;
+    padding:16px;
+    line-height:1.5;
+}
+.schedule-card h3{margin:0 0 6px;color:#7edb53;font-size:1.1rem;}
+.schedule-card ul{padding-left:20px;margin:6px 0;}
+.schedule-card li{margin-bottom:4px;}
+
+.schedule-card ul{list-style:none;padding:0;margin:6px 0;}
+.schedule-card li{
+    display:flex;
+    gap:12px;
+    margin-bottom:8px;
+    align-items:center;
+    padding:12px 0;    
+    border-bottom:1px solid #ffffff;  
+}
+.slot-img{
+    width:150px;
+    height:120px;
+    object-fit:cover;
+    border-radius:8px;
+}
+.slot-text{line-height:1.4;}
+.schedule-card li:last-child{border-bottom:none;}  
