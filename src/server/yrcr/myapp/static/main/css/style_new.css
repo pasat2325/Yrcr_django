@@ -380,7 +380,7 @@ h2 {
     display: flex;
     gap: 12px;
     margin-bottom: 8px;
-    align-items: center;
+    align-items: flex-start;
     padding: 12px 0;
     border-bottom: 1px solid var(--text-color);
 }
@@ -453,4 +453,16 @@ div.fc-scroller {
 }
 #applyBtn:hover {
     cursor: pointer;
+}
+
+/*
+image
+*/
+.slot-img{
+  width: 200px !important;      
+  height: 150px !important;     
+  object-fit: cover;            
+  image-rendering: crisp-edges; 
+  flex: 0 0 auto;               
+  margin-right: 10px;
 }

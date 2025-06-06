@@ -130,7 +130,17 @@ function renderSchedule(s){
               <b>${sl.label}</b> (${sl.time})<br>
               ${sl.place}<br>
               ${sl.weather || ""}<br>
-              ${sl.reason || ""}
+              ${sl.reason || ""}<br>
+              ${
+                sl.label === "점심" && sl["점심식당"]
+                  ? `근처식당: ${sl["점심식당"]}<br>상세정보: <a href="${sl["식당정보"]}" target="_blank">${sl["식당정보"]}</a><br>`
+                  : ""
+              }
+              ${
+                sl.label === "저녁" && sl["저녁식당"]
+                  ? `근처식당: ${sl["저녁식당"]}<br>상세정보: <a href="${sl["식당정보"]}" target="_blank">${sl["식당정보"]}</a><br>`
+                  : ""
+              }
             </div>
           </li>`).join("")}
       </ul>

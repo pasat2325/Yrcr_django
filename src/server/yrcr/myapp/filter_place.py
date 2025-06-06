@@ -20,7 +20,19 @@ def score_place(place, user_pref, in_out_map):
     
     return score
 
-def filter_top_places(all_places, user_pref, in_out_map, top_n=20):
+def filter_top_places(all_places, user_pref, in_out_map, top_n, exclude):
+    if exclude is None:
+        exclude = set()
+    
+    scored = []
+
     for place in all_places:
-        place["score"] = score_place(place, user_pref, in_out_map)
-    return sorted(all_places, key=lambda p: p["score"], reverse=True)[:top_n]
+        name = place["place_name"]
+        if name in exclude:
+            continue
+        score = score_place(place, user_pref,in_out_map)
+        scored.append((name,score))
+
+    scored.sort(key = lambda x: x[1], reverse= True)
+    top_names = [name for name, _ in scored[:top_n]]
+    return [p for p in all_places if p["place_name"] in top_names]
