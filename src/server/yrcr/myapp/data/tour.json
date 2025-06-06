@@ -101,12 +101,6 @@
     "image_path": "https://www.todaygwangju.com/news/photo/202502/210071_199599_3053.jpg"
   },
   {
-    "place_name": "무진고성",
-    "place_category": "역사/유적지",
-    "themes": ["전통적인", "조용한", "혼자가기좋은"],
-    "image_path": "https://ojsfile.ohmynews.com/STD_IMG_FILE/2021/1118/IE002898727_STD.jpg"
-  },
-  {
     "place_name": "오백전",
     "place_category": "역사/유적지",
     "themes": ["전통적인", "조용한", "혼자가기좋은"],
@@ -641,11 +635,6 @@
     "image_path": "https://imgnews.pstatic.net/image/421/2023/09/21/0007065896_001_20230921151618722.jpg"
   },
   {
-    "place_name": "세심폭포",
-    "place_category": "자연관광",
-    "themes": ["힐링", "조용한", "가볍게", "가족과함께"]
-  },
-  {
     "place_name": "병천사서원",
     "place_category": "역사/유적지",
     "themes": ["전통적인", "조용한", "힐링"],
@@ -789,7 +778,7 @@
   },
   {
     "place_name": "천제단",
-    "place_category": "역사/유적지지",
+    "place_category": "역사/유적지",
     "themes": ["감성", "조용한", "가볍게"],
     "image_path": "https://mblogthumb-phinf.pstatic.net/MjAxNzA2MDdfODcg/MDAxNDk2Nzk3MTU2Nzkx.6_m1VPpNFgmTbCVmZT06_QUflvDrqIlfAjXIS-3NUN4g.hce-EnZlWC2A3ZnO38YPqHEGTOBid00fsQMAypzbwJEg.JPEG.uhak_gj/%EB%AC%B4%EB%93%B1%EC%82%B0_%EC%B2%9C%EC%A0%9C%EB%8B%A8_7.JPG?type=w800"
   },
@@ -964,12 +953,6 @@
     "place_category": "문화시설",
     "themes": ["힐링", "감성", "가족과함께"],
     "image_path": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTA1MTNfMTc2%2FMDAxNjIwODczMDUwMzcx.fnG7A9aCcDbus6VpqbuWZA8rpoREv7Kx5mCjl2wPRx8g.C46VAgO8lFUDKaUGINzIGAKoESzfRcOAZC5nlqNk6U0g.JPEG.leeheuijin%2FIMG%25A3%25DF20210511%25A3%25DF160457%25A3%25DF549.jpg"
-  },
-  {
-    "place_name": "동명동한옥체험시설",
-    "place_category": "문화시설",
-    "themes": ["감성", "조용한", "힐링"],
-    "image_path": "https://www.gjw.or.kr/gdcsc/ytboard/data/gallery/image2_160525252662819300.jpg"
   },
   {
     "place_name": "유유한",
