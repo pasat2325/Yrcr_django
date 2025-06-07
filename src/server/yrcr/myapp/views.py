@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from django.http import StreamingHttpResponse, JsonResponse,HttpResponse
+from django.http import StreamingHttpResponse, JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from datetime import datetime, timedelta
 from dotenv import load_dotenv
@@ -9,7 +9,7 @@ from pathlib import Path
 from collections import defaultdict
 import json, os, random
 
-from .weather        import get_weather_forecast, make_weather_map, get_place_weather_map
+from .weather        import get_weather_forecast, make_weather_map, get_place_weather_map, get_simple_weather
 from .routes         import find_best_routes
 from .filter_place   import filter_top_places
 from .city_coords    import CITY_COORDS
@@ -18,7 +18,7 @@ from .system_prompt import build_system_prompt
 
 # 관광지 추천 시 기본으로 선택할 상위 장소의 개수
 DEFAULT_TOP_PLACES_COUNT = 10
-TOP_POOL = 60
+#TOP_POOL = 60
 
 load_dotenv()
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
@@ -30,6 +30,7 @@ food_cache = {}
 #tour.json 캐싱
 with open(BASE_DIR / "data" / "tour.json", encoding="utf-8") as f:
     ALL_PLACES_CACHE: list[dict] = json.load(f)
+
 
 def stream_response(text):
     def generate():
@@ -48,11 +49,11 @@ def filter_forecast_by_date_range(forecast, start_dt, end_dt):
     return "\n".join(out) if out else "날씨 정보를 불러올 수 없음"
 
 # 사용자의 선호를 바탕으로 n개의 상위 관광지를 필터링한다.
-def recommend_places(all_places, coord_map, inout_map, image_map, user_pref, top_n = DEFAULT_TOP_PLACES_COUNT, exclude = None):
+def recommend_places(all_places, coord_map, inout_map, image_map, user_pref, weather_status, target_city,top_n = DEFAULT_TOP_PLACES_COUNT, exclude = None):
     if exclude is None:
         exclude = set()
 
-    top_places = filter_top_places(all_places,user_pref,inout_map,top_n,exclude)
+    top_places = filter_top_places(all_places,user_pref,inout_map,weather_status, coord_map, target_city, top_n,exclude)
     foods = []
     for p in top_places:
         if p["place_name"] in coord_map:
@@ -114,8 +115,10 @@ def pick_four_places_gpt(top_places, user_pref, weather_map):
     {"role":"system","content":(
         "다음 JSON 후보 20곳 중 *4곳*만 골라라.\n"
         "사용자의 태그와 장소의 날씨를 모두 고려해서 장소를 골라라."
-        "규칙: 유사 유형(계곡·폭포 등)은 절대 여러개 뽑지마."
-        "기온이 매우 덥거나, 비가 내리면 indoor == 실내 장소를 2곳 이상 포함.\n\n"
+        "중요 규칙들: 반드시 지켜라.\n"
+        "1. 유사 유형(예: 계곡, 폭포, 호수 등 자연 수계)은 **단 1개만** 선택할 것. 여러 개 고르면 실격.\n"
+        "2. 날씨가 '더운 날씨' 또는 '비 오는 날씨'일 경우, indoor == True인 장소를 **최소 2개 이상** 포함할 것.\n"
+        "3. 4개 장소는 유형과 분위기가 겹치지 않게 **다양성**을 갖출 것.\n"
         "기온 해석: 25°C 이상: '더운 날씨', 15°C 이상 ~24°C 이하: '선선한 날씨', 14°C 이하: '쌀쌀한 날씨'."
         "반드시 아래 형식 그대로 **json** 객체로 반환:\n"
          '{ \"places\": [\"장소A\",\"장소B\",...] }')},
@@ -177,7 +180,7 @@ def make_one_day_schedule(top_places, user_pref, coords, forecast_raw, food_dict
 
     # 모델 호출
     completion = client.chat.completions.create(
-        model="gpt-4o",
+        model="gpt-4o-mini",
         messages=history,
         response_format={"type": "json_object"}   # 순수 JSON 강제
     )
@@ -223,6 +226,25 @@ def get_food_for_place(place_name, coord_map):
 def pop_daily_candidates(pool, visited, k=10):
     remaining = [p for p in pool if p["place_name"] not in visited]
     return remaining[:k]
+
+@csrf_exempt
+def extract_tags(request):
+    if request.method != "POST":
+        return JsonResponse({"error": "허용되지 않은 메서드입니다."}, status=405)
+
+    try:
+        payload = json.loads(request.body.decode("utf-8"))
+        user_msg = payload.get("message", "")
+    except json.JSONDecodeError:
+        return JsonResponse({"error": "잘못된 요청입니다."}, status=400)
+
+    # tag_extraction_gpt가 StreamingHttpResponse를 반환할 수도 있으니 처리
+    result = tag_extraction_gpt(user_msg)
+    if isinstance(result, StreamingHttpResponse):
+        return result
+
+    # 리스트 형태의 태그를 JSON으로 반환
+    return JsonResponse({"tags": result})
 
 @csrf_exempt
 def index(request):
@@ -272,16 +294,48 @@ def index(request):
     # OpenWeatherMap 5일 예보 API 호출 (매일 동일 forecast_raw 사용)
     forecast_raw = get_weather_forecast(lat, lon)
 
-    top_pool, image_map, foods_pool = recommend_places(
-    ALL_PLACES_CACHE, coord_map, inout_map, image_map,
-    user_pref, top_n=TOP_POOL, exclude=set()
-    )
-    
-    # foods를 food_dict로 만들어 향후 lunch_foods 또는 dinner_foods 조회 시 O(1).
-    food_dict_global = defaultdict(list)
-    for f in foods_pool:
-        food_dict_global[f["standard"]].append(f)
 
+    def gen(image_map=image_map):
+        visited_places = set()
+        for day_idx in range(diff_days):
+            date_i     = start_dt + timedelta(days=day_idx)
+            date_str_i = date_i.strftime("%Y-%m-%d")
+
+            # 오늘 날씨 정보
+            daily_weather_status = get_simple_weather(forecast_raw, date_str_i)
+            print("🔵 오늘의 날씨 대체로 ",daily_weather_status)
+            today_places, image_map, foods_today = recommend_places(
+            ALL_PLACES_CACHE, coord_map, inout_map, image_map,
+            user_pref, daily_weather_status, target_city,
+            top_n=DEFAULT_TOP_PLACES_COUNT,
+            exclude=visited_places
+            )
+            food_dict_today = defaultdict(list)
+            for food in foods_today:
+                food_dict_today[food["standard"]].append(food)
+
+            # 좌표 맵  
+            coords_today = {p["place_name"]: (p["latitude"], p["longtitude"]) for p in today_places}
+
+            # 날씨 맵  
+            place_weather_map = get_place_weather_map(today_places, forecast_raw, date_str_i)
+
+            # 1일 스케줄 생성 
+            one_day = make_one_day_schedule(
+                today_places, user_pref, coords_today,
+                forecast_raw, food_dict_today, image_map,
+                place_weather_map, date_str_i
+            )
+            visited_places.update(one_day["picked"])
+            yield json.dumps(one_day, ensure_ascii=False) + "\n"
+
+    return StreamingHttpResponse(
+    gen(),
+    content_type="application/x-ndjson; charset=utf-8"
+    )
+
+
+    """
     # 방문 이력 집합
     visited_places = set()
 
@@ -294,17 +348,18 @@ def index(request):
         date_i     = start_dt + timedelta(days=day_idx)
         date_str_i = date_i.strftime("%Y-%m-%d")
 
-        # 오늘 쓸 후보 10개 
-        today_places = [p for p in top_pool
-                    if p["place_name"] not in visited_places][:DEFAULT_TOP_PLACES_COUNT]
-
-        # 오늘 쓸 음식 dict 
+        # 오늘 날씨 정보
+        daily_weather_status = get_simple_weather(forecast_raw, date_str_i)
+        print("🔵 오늘의 날씨 대체로 ",daily_weather_status)
+        today_places, image_map, foods_today = recommend_places(
+        ALL_PLACES_CACHE, coord_map, inout_map, image_map,
+        user_pref, daily_weather_status, target_city,
+        top_n=DEFAULT_TOP_PLACES_COUNT,
+        exclude=visited_places
+        )
         food_dict_today = defaultdict(list)
-        for p in today_places:
-            food_dict_today.update({
-                k: v for k, v in food_dict_global.items()
-                if any(f["standard"] == k and f["standard"] == p["place_name"] for f in v)
-            })
+        for food in foods_today:
+            food_dict_today[food["standard"]].append(food)
 
         # 좌표 맵  
         coords_today = {p["place_name"]: (p["latitude"], p["longtitude"]) for p in today_places}
@@ -323,8 +378,12 @@ def index(request):
         visited_places.update(one_day["picked"])
         all_day_schedules.append(one_day)
 
-    return JsonResponse({
-    "status": "multi_day_generated" if diff_days >= 1 else "schedule_generated",
+    jsonr = JsonResponse({
+    "status": "multi_day_generated" if diff_days >= 2 else "schedule_generated",
     "schedules": all_day_schedules
     })
+
+    #print(jsonr.content.decode("utf-8"))
+    #return jsonr
+    """
     

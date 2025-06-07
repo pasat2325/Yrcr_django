@@ -20,5 +20,5 @@ from myapp import views
 
 urlpatterns = [
     path('', views.index, name = 'index'),
-    
+    path('extract_tags/', views.extract_tags, name='extract_tags'),
 ]

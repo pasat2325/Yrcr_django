@@ -125,3 +125,28 @@ def get_place_weather_map(top_places, forecast_raw, date_str):
         place_map[p["place_name"]] = summary
 
     return place_map
+
+def get_simple_weather(forecast_raw, date_str, rain_threshold = 0.1, hot_threshold = 28.0):
+    # pop -> probability of precipitation : 강수확률 0.0 ~ 1.0
+    pops = []
+
+    # 기온
+    temps = []
+
+    # 특정 date의 모든 예보를 가져와서, 강수확률 평균을 낸 뒤, rain_threshold 보다 강수확률 평균이 높다면
+    # 해당 date의 simple weather -> 비
+    for entry in forecast_raw.get("list", []):
+        if entry["dt_txt"].startswith(date_str):
+            temps.append(entry["main"]["temp"])
+            pops.append(entry.get("pop", 0.0))
+    
+    # 강수->확률은 평균
+    avg_pop = sum(pops) / len(pops) if pops else 0.0
+
+    # 기온->최고 기온 (잠깐이라도 폭염이 있다면 더운 날로 간주함.)
+    max_temp = max(temps) if temps else 0.0
+    if avg_pop  >= rain_threshold:
+        return "비"
+    if max_temp >= hot_threshold:
+        return "더운 날씨"
+    return "맑음"

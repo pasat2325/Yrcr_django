@@ -41,7 +41,7 @@
 
         <div class="date" style="display: flex; justify-content: space-between;">
           <h1><i class="fa-regular fa-calendar"></i> 날짜 선택</h1>
-          <button id="applyBtn" disabled>적용하기</button>
+          <button id="applyBtn" type="button" disabled>적용하기</button>
         </div>
         <div id='calendar'></div>
 
@@ -56,14 +56,13 @@
     <!-- 메인 콘텐츠 -->
     <div id="root">
       <div id="inchat">
-        <div id="chatbox" style ="padding-bottom:70px">
-          <div class="chat-profile">
-          <img src="{% static 'main/images/yrcr_logo.png' %}" alt="bot" class="profile-img">
-          </div>
-        </div>
-      </div>
 
-      <div id="chatbox-bottom-space" style="height: 8rem"></div>
+            <div id="chatbox" style ="padding-bottom:70px">
+          </div>
+
+      <div id="chatbox-bottom-space" style="height: 8rem">
+        <div id="chat-spinner" style="display:none;"></div>
+      </div>
 
       <div>
         <div style="display: flex">
@@ -75,8 +74,13 @@
       </div>
     </div>
 
+    <script>
+    
+    window.BOT_IMAGE_URL = "{% static 'main/images/yrcr_logo.png' %}";
+    </script>
     <!-- JS -->
     <script src="{% static 'main/js/index.js' %}"></script>
+
     <!--
     <script>
       $(function () {
@@ -180,5 +184,6 @@
   
     </script>\
     -->
+
   </body>
 </html>
