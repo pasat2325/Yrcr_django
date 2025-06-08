@@ -12,7 +12,6 @@ def get_weather_forecast(lat, lon):
     response = requests.get(url)
     return response.json()
 
-
 def make_weather_map(forecast_raw, ordered_places, date_str):
     """
     forecast_raw: OpenWeather 5일 예보 JSON
@@ -126,7 +125,9 @@ def get_place_weather_map(top_places, forecast_raw, date_str):
 
     return place_map
 
+
 def get_simple_weather(forecast_raw, date_str, rain_threshold = 0.1, hot_threshold = 28.0):
+
     # pop -> probability of precipitation : 강수확률 0.0 ~ 1.0
     pops = []
 
@@ -150,3 +151,54 @@ def get_simple_weather(forecast_raw, date_str, rain_threshold = 0.1, hot_thresho
     if max_temp >= hot_threshold:
         return "더운 날씨"
     return "맑음"
+
+def get_slot_weather(forecast_raw: dict, date_str: str) -> dict:
+    """
+    OpenWeatherMap 5일 예보(forecast_raw)에서 지정 일(date_str)의
+    아침/점심/오후/저녁 슬롯별 날씨 요약을 반환한다.
+
+    Args:
+        forecast_raw (dict): OpenWeatherMap 5일 예보 JSON
+        date_str (str): 'YYYY-MM-DD' 형식의 날짜 문자열
+
+    Returns:
+        dict: {
+            "아침": "맑음, 22.3°C, 강수 0%",
+            "점심": "소나기, 28.1°C, 강수 60%",
+            "오후": "구름많음, 26.5°C, 강수 20%",
+            "저녁": "비, 23.2°C, 강수 80%"
+        }
+    """
+    SLOT_RANGES = {
+    "아침": ("09:00", "11:00"),
+    "점심": ("12:00", "14:00"),
+    "오후": ("15:00", "17:00"),
+    "저녁": ("18:00", "20:00"),
+    }
+    
+    slot_weather = {}
+
+    for slot, (start_time, end_time) in SLOT_RANGES.items():
+        start_dt = datetime.strptime(f"{date_str} {start_time}", "%Y-%m-%d %H:%M")
+        end_dt   = datetime.strptime(f"{date_str} {end_time}", "%Y-%m-%d %H:%M")
+
+        temps = []
+        pops  = []
+        descs = []
+
+        for entry in forecast_raw.get("list", []):
+            entry_dt = datetime.fromtimestamp(entry["dt"])
+            if start_dt <= entry_dt <= end_dt:
+                temps.append(entry["main"]["temp"])
+                pops.append(entry.get("pop", 0) * 100)
+                descs.append(entry["weather"][0]["main"])
+
+        if temps:
+            avg_temp    = sum(temps) / len(temps)
+            avg_pop     = sum(pops) / len(pops)
+            common_desc = max(set(descs), key=descs.count)
+            slot_weather[slot] = f"{common_desc}, {avg_temp:.1f}°C, 강수 {avg_pop:.0f}%"
+        else:
+            slot_weather[slot] = "정보없음"
+
+    return slot_weather

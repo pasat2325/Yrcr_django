@@ -192,58 +192,56 @@ function handleJsonSchedule(data) {
     addScheduleBox(html);
 }
 
-// 2) 다일정 렌더링
-function renderMultiDaySchedule(daycnt,days) {
-    return `
-    <div class="multi-day-schedule">
-      ${days.map((day, idx) => {
-        const sch = day.schedule || {};
-        const reason = sch.reason || "추천 루트 정보가 없습니다.";
-        const slots = Array.isArray(sch.slots) ? sch.slots : [];
+function renderMultiDaySchedule(daycnt, days) {
+  return `
+  <div class="multi-day-schedule">
+    ${days.map((day, idx) => {
+      // — 이제 day.slots를 바로 사용
+      const slots = Array.isArray(day.slots) ? day.slots : [];
 
-        return `
-        <div class="day-block">
-          <h2>Day ${daycnt} — ${day.date || "날짜 없음"}</h2>
-          <p class="day-reason">${reason}</p>
-          <ul class="slot-list">
-            ${slots.map(slot => {
-              const label = slot.label || "";
-              const time = slot.time || "";
-              const place = slot.place || "";
-              const weather = slot.weather || "";
-              const slotReason = slot.reason || "";
-              const lunch = slot["점심식당"] || "";
-              const dinner = slot["저녁식당"] || "";
-              const infoLink = slot["식당정보"] !== "없음" ? slot["식당정보"] : "";
+      return `
+      <div class="day-block">
+        <h2>Day ${daycnt} — ${day.date || "날짜 없음"}</h2>
+        <ul class="slot-list">
+          ${slots.map(slot => {
+            const label      = slot.label || "";
+            const time       = slot.time  || "";
+            const place      = slot.place || "";
+            const weather    = slot.weather || "";
+            const slotReason = slot.reason  || "";
+            const lunch      = slot["점심식당"] || "";
+            const dinner     = slot["저녁식당"] || "";
+            const infoLink_lun   = slot["점심식당정보"] || "";
+            const infoLink_din   = slot["저녁식당정보"] || "";
 
-              return `
-              <li class="slot-item">
-                <img src="${slot.image||''}" alt="${place}" class="slot-img">
-                <div class="slot-info">
-                  <div class="slot-header">
-                    <span class="slot-label">${label}</span>
-                    <span class="slot-time">${time}</span>
-                  </div>
-                  <div class="slot-place">${place}</div>
-                  ${weather ? `<div class="slot-weather">${weather}</div>` : ""}
-                  ${slotReason ? `<div class="slot-reason">${slotReason}</div>` : ""}
-                  ${label === "점심" && lunch ? `
-                    <div class="slot-meal">
-                      🍽 점심식당: ${lunch}<br>
-                      ${infoLink ? `<a href="${infoLink}" target="_blank">상세정보 보기</a>` : ""}
-                    </div>` : ""}
-                  ${label === "저녁" && dinner ? `
-                    <div class="slot-meal">
-                      🍽 저녁식당: ${dinner}<br>
-                      ${infoLink ? `<a href="${infoLink}" target="_blank">상세정보 보기</a>` : ""}
-                    </div>` : ""}
+            return `
+            <li class="slot-item">
+              <img src="${slot.image||''}" alt="${place}" class="slot-img">
+              <div class="slot-info">
+                <div class="slot-header">
+                  <span class="slot-label">${label}</span>
+                  <span class="slot-time">${time}</span>
                 </div>
-              </li>`;
-            }).join("")}
-          </ul>
-        </div>`;
-      }).join("")}
-    </div>`;
+                <div class="slot-place">${place}</div>
+                ${weather    ? `<div class="slot-weather">${weather}</div>`     : ""}
+                ${slotReason ? `<div class="slot-reason">${slotReason}</div>` : ""}
+                ${label === "점심" && lunch ? `
+                  <div class="slot-meal">
+                    🍽 점심식당: ${lunch}<br>
+                    ${infoLink_lun ? `<a href="${infoLink_lun}" target="_blank">상세정보 보기</a>` : ""}
+                  </div>` : ""}
+                ${label === "저녁" && dinner ? `
+                  <div class="slot-meal">
+                    🍽 저녁식당: ${dinner}<br>
+                    ${infoLink_din ? `<a href="${infoLink_din}" target="_blank">상세정보 보기</a>` : ""}
+                  </div>` : ""}
+              </div>
+            </li>`;
+          }).join("")}
+        </ul>
+      </div>`;
+    }).join("")}
+  </div>`;
 }
 
 function addScheduleBox(html) {

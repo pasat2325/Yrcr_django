@@ -1,4 +1,4 @@
-from .distance import total_distance
+from .routes.distance import total_distance
 from .greedy import greedy_route_order  
 import itertools
 
