@@ -54,8 +54,33 @@ for i in news_place:
     title = i.get_text()
     places.append(title)
 
+ # 이미지 URL 리스트
+img_urls = []
 
-df = pd.DataFrame(zip(titles, places, date), columns=['title', 'place', 'date'])
+# 모든 이미지 태그를 찾고, 이미지의 src 속성 값 추출
+for img in soup.find_all('img'):
+    img_url = img.get('src')
+    if img_url:
+        # 절대 경로로 변환 (상대 경로일 경우)
+        if not img_url.startswith('http'):
+            img_url = 'https://dmgj.kr/'+ img_url
+         # '2025'가 포함된 이미지 URL만 필터링
+        if '2025' in img_url:
+            img_urls.append(img_url)
+
+# 행사 세부사항 링크 크롤
+links = []
+
+for a_tag in soup.find_all("a",class_='pic',href=True):  # 모든 <a> 태그에서 href 속성 추출
+    link = a_tag.get("href")
+    if link:
+            # 절대 경로로 변환 (상대 경로일 경우)
+        if not link.startswith('http'):
+            link = url + link
+        links.append(link)
+
+
+df = pd.DataFrame(zip(titles, places, date, img_urls, links), columns=['title', 'place', 'date', 'img_url', 'link'])
 print(df)
 
 
@@ -65,7 +90,9 @@ for _, row in df.iterrows():
     exhibition_db.objects.get_or_create(
         title=row['title'],
         place = row['place'],
-        new_date = row['date']
+        new_date = row['date'],
+        img_url = row['img_url'],
+        description = row['link']
         
     )
 print("데이터프레임의 모든 데이터가 exhibition_db에 저장되었습니다.")

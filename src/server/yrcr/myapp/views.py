@@ -6,7 +6,28 @@ from django.views.decorators.csrf import csrf_exempt
 from .utils.http_helper         import stream_response
 from .scheduling.tag_extraction import tag_extraction_gpt
 from .services.plan_service import generate_schedule_stream
+from myapp.models import tour_db,exhibition_db
 
+from django.shortcuts import render
+from django.http import StreamingHttpResponse, JsonResponse
+from django.views.decorators.csrf import csrf_exempt
+from datetime import datetime
+from dotenv import load_dotenv
+from openai import OpenAI
+from myapp.models import tour_db,exhibition_db
+from pathlib import Path
+import json, os, random
+
+
+from django.http import HttpResponse
+from django.shortcuts import render,redirect # render는 html파일을 보여주는 함수, render함수는 HttpResponse를 반환함.
+from .models import exhibition_db, tour_db  # 장고 admin에서 모델 관리하기
+from django.utils import timezone
+
+import requests
+from django.http import JsonResponse,HttpResponseBadRequest
+from django.views.decorators.csrf import csrf_exempt
+import json
 @csrf_exempt
 def extract_tags(request):
     if request.method != "POST":
@@ -25,6 +46,11 @@ def extract_tags(request):
 
     # 리스트 형태의 태그를 JSON으로 반환
     return JsonResponse({"tags": result})
+
+def festival_view(request):
+    festival_list = exhibition_db.objects.all()  # 최신순으로 정렬하여 상위 10개만 가져옴
+    return render(request, 'main/festival.html', {'festival_list': festival_list})
+
 
 @csrf_exempt
 def index(request):
