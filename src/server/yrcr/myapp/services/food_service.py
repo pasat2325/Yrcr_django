@@ -1,10 +1,11 @@
 import requests
+import os
 
 def select_food(latitude, longtitude,s_place_name):
-    
+    api_key = os.getenv("KAKAO_API_KEY")
     url = "https://dapi.kakao.com/v2/local/search/category.json"
     headers = {
-        "Authorization": "KakaoAK db898909015606a699e8d7f3ef616d5e"
+        "Authorization": api_key
     }
     params = {
         "category_group_code": "FD6",
