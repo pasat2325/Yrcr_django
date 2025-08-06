@@ -50,7 +50,7 @@ def filter_top_places(all_places, user_pref, in_out_map, weather_status, coord_m
     
     scored.sort(key=lambda x: x[0], reverse=True)
     
-    print("\n📊 관광지 점수:")
+    print("\n 관광지 점수:")
     for score, place in scored[:top_n]:
         print(f"- {place['place_name']}: {score:.2f}")
 
